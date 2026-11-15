@@ -135,11 +135,16 @@ Nouveau texte :
 
 > **You're online.** Approve it, pay your first month, and we finish your website and put it live on your own domain. New price, new photo, new promo? Send us one message.
 
-### 4.3 Badges sous le bouton du hero
+### 4.3 Sous-titre du hero
+
+Garder le titre actuel « Your website. We handle everything. » tel quel. Remplacer uniquement le sous-titre par :
+> More customers find you on Google. We design it, build it and keep it running, for $0 upfront. You only pay once you love it.
+
+### 4.4 Badges sous le bouton du hero
 
 Remplacer `Live in 3 days` par `Your preview in 3 days`. Garder `Designed & built for free` et `Cancel anytime`.
 
-### 4.4 Formulaire (les 8 questions)
+### 4.5 Formulaire (les 8 questions)
 
 - Vérifier que le formulaire demande : **logo, photos, et 1 ou 2 sites que le client aime** (inspiration), ainsi que **l'outil de réservation ou de commande qu'il utilise** (s'il en a un). Ajouter ce qui manque.
 - Ajouter une **case à cocher obligatoire** juste avant l'envoi :
