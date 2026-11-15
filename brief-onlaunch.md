@@ -87,7 +87,7 @@ Petite info-bulle (icône ⓘ) à côté de « Google Maps listing optimized » 
 > We link your new website to your Google Maps listing and update your hours, photos, categories and description, so you look great when people search nearby.
 
 Texte sous les cartes (petit) :
-> A change request is one message with up to 5 small updates (a price, a photo, opening hours, a promo…). New features or a redesign are quoted separately. Need more requests? $15 per extra request.
+> A change request is one message with up to 5 small updates: a price, a photo, opening hours, a promo… Need more? Switch to Growth anytime.
 
 Texte au-dessus des cartes (remplace le bandeau actuel) :
 > ✓ You see your homepage before you pay anything. Don't love it? You owe nothing.
@@ -190,7 +190,7 @@ Remplacer `Live in 3 days` par `Your preview in 3 days`. Garder `Designed & buil
 > Your homepage comes with 2 free rounds of adjustments. Just send everything you'd like to change in one message. Your preview stays available for 7 days. Once you approve it, we finish the rest of your website, and adjustments are included until it goes live.
 
 **Ajouter — "How do changes work?"**
-> Send us a message on WhatsApp with what you'd like to update. One message can include up to 5 small updates (a price, a photo, opening hours, a promo…). Pro includes 2 requests per month, done within 48h. Growth includes 8 requests per month, done within 24h. Extra requests are $15 each.
+> Just send us a WhatsApp message with what you'd like to update. One message can include up to 5 small updates (a price, a photo, opening hours, a promo…). Pro includes 2 requests a month, done within 48h. Growth includes 8 requests a month, done within 24h.
 
 **Ajouter — "What do I get every month?"**
 > Hosting, security, backups, your change requests, support 7 days a week, and a short monthly report: how many people visited your website, called you, asked for directions or booked.
@@ -214,20 +214,73 @@ Mettre à jour pour que ce soit cohérent avec la nouvelle offre :
 - **Article 2 (Free design and build)** : la gratuité couvre la page d'accueil + 2 tours de modifications. L'aperçu reste disponible 7 jours.
 - **Article 3 (Subscription)** : ajouter le paiement annuel (2 mois offerts, payé d'avance, non remboursable, résiliable pour l'année suivante).
 - **Article 4 (Cancel)** : avant 12 mois de paiement cumulé, le site est mis hors ligne à la résiliation. Après 12 mois, le client reçoit une copie complète des fichiers de son site et une aide pour le remettre en ligne ailleurs.
-- **Article 5 (Changes)** : remplacer « Growth: unlimited changes » par : Pro 2 demandes/mois sous 48h, Growth 8 demandes/mois sous 24h, une demande = un message avec jusqu'à 5 petites mises à jour, 15 $ par demande supplémentaire, les demandes non utilisées ne se reportent pas. Les nouvelles fonctionnalités et les refontes sont facturées à part.
+- **Article 5 (Changes)** : remplacer « Growth: unlimited changes » par : Pro 2 demandes/mois sous 48h, Growth 8 demandes/mois sous 24h, une demande = un message avec jusqu'à 5 petites mises à jour, les demandes non utilisées ne se reportent pas. Les nouvelles fonctionnalités et les refontes ne font pas partie des modifications incluses. **Ne pas mentionner de prix pour des demandes supplémentaires.**
 - **Article 6 (Support)** : support 7 jours sur 7 pour les deux formules.
 - **Article 8 (Domain name)** : le domaine est enregistré par onlaunch au nom du client et payé par onlaunch tant que l'abonnement est actif. En cas de départ, à tout moment, il est transféré gratuitement au client.
 - **Nouvel article (Google Maps listing, Growth uniquement)** : onlaunch met à jour la fiche Google Maps existante du client (lien vers le site, horaires, photos, catégories, description), avec l'accès donné par le client. onlaunch ne garantit pas le classement sur Google Maps.
 
 ---
 
-## 10. Autres corrections sur le site
+## 10. Le calculateur « What it costs you » (à refaire, plus percutant)
 
-1. **Domaine** : mettre le site sur `onlaunch.io` (le domaine de l'email) au lieu de `onlaunch-io.netlify.app`. Mettre à jour `og:url` et l'URL canonique.
-2. **Badge « Powered by Netlify »** : il apparaît sur toutes les pages, y compris le formulaire. Il est injecté par Netlify (script `/.netlify/scripts/hud`), pas par le code du site : à désactiver dans les réglages Netlify.
-3. **Aucun outil de mesure installé** : ajouter un outil d'analyse (Plausible ou Google Analytics 4) avec des événements sur : début du formulaire, envoi du formulaire, clic WhatsApp, clic sur un bouton de prix, bascule Monthly/Yearly. Sans ça, impossible de savoir ce qui convertit.
-4. **Section « Our work » / preuve sociale** : créer une section entre le tableau comparatif et « Three steps » pour afficher de vrais sites clients (capture + lien + nom du commerce + une phrase du client). **Ne rien inventer** : tant qu'il n'y a pas de vrais clients, masquer la section.
-5. **Section « Who's behind onlaunch »** : petite section avec photo, prénom et 2 lignes de présentation du fondateur. Contenu `[À REMPLIR]`.
-6. **Bandeau défilant** : retirer « Join the businesses that stopped being invisible » tant qu'il n'y a pas de clients à montrer.
-7. **Calculateur** : remplacer le gros « $1,500 » rouge par une couleur moins agressive et afficher l'hypothèse de calcul sous le résultat (ex. « Based on 1 in 4 customers finding you online first »). Afficher le prix du plan selon le mode Monthly/Yearly choisi.
-8. **Démo vidéo** : la seule démo est un restaurant fictif (Bella Napoli). La remplacer par un vrai site client dès qu'il y en a un.
+**Garder le style actuel : gros chiffre rouge, carte noire à droite.** Ne pas adoucir les couleurs. Le but : que le visiteur se dise « il me faut un site, maintenant ».
+
+### 10.1 Étape 1 — Le type de commerce (nouveau)
+
+Au-dessus des curseurs, une rangée de pastilles cliquables :
+
+`Restaurant` `Café` `Spa & Salon` `Gym & Studio` `Clinic` `Hotel` `Other`
+
+Cliquer sur une pastille pré-remplit les deux curseurs avec des valeurs typiques et met à jour le texte (ex. « restaurants near you ») :
+
+| Type | Customers per month | Average spend |
+|---|---|---|
+| Restaurant | 600 | $25 |
+| Café | 900 | $8 |
+| Spa & Salon | 150 | $50 |
+| Gym & Studio | 120 | $45 |
+| Clinic | 200 | $80 |
+| Hotel | 80 | $120 |
+| Other | 300 | $20 |
+
+Par défaut : **Restaurant** sélectionné.
+
+### 10.2 Étape 2 — Les deux curseurs (garder)
+
+- Customers per month (de 20 à 3 000)
+- Average spend per customer (de $5 à $300)
+
+### 10.3 Le calcul
+
+`Manque par mois = clients par mois × 25 % × dépense moyenne`
+(Hypothèse : 1 client sur 4 trouve un commerce en ligne avant d'y aller. C'est la même logique que le calculateur actuel.)
+
+### 10.4 Les résultats (carte noire, dans cet ordre)
+
+1. **Gros chiffre rouge :** `−$3,750 / month` (mis à jour en direct, avec une animation des chiffres qui défilent)
+2. `Missed every day` → `−$123`
+3. `Missed every year` → `−$45,000`
+4. **Compteur en direct (nouveau) :**
+   > **Since you opened this page: −$0.47**
+
+   Il démarre au chargement de la page et augmente chaque seconde, au rythme de la perte quotidienne (manque par jour ÷ 86 400 par seconde). En rouge, avec les centimes qui défilent. C'est l'élément le plus marquant : le visiteur voit l'argent partir pendant qu'il lit.
+5. `Your onlaunch plan` → `$97 / mo` (ou `$81 / mo` si le mode Yearly est sélectionné dans la section Pricing)
+6. **Ligne en vert :** `Pays for itself with 4 customers / month` (= prix du plan ÷ dépense moyenne, arrondi au supérieur)
+7. **Phrase choc, calculée :**
+   > **You're missing 39× the price of your website every month.**
+
+   (= manque par mois ÷ prix du plan, arrondi à l'entier.)
+8. **Bouton dynamique :** `Stop losing $3,750/month →` (le montant suit le résultat). Il ouvre le formulaire.
+
+### 10.5 Mention en bas (garder, obligatoire)
+
+> Estimate only. Around 3 in 4 people search online before visiting a local business (Google). Your results will depend on your business.
+
+---
+
+## 11. Autres corrections sur le site
+
+1. **Aucun outil de mesure installé** : ajouter un outil d'analyse (Plausible ou Google Analytics 4) avec des événements sur : début du formulaire, envoi du formulaire, clic WhatsApp, clic sur un bouton de prix, bascule Monthly/Yearly, utilisation du calculateur. Sans ça, impossible de savoir ce qui convertit.
+2. **Section « Our clients » / preuve sociale** : créer une section juste après le tableau comparatif pour afficher de vrais témoignages (vidéo courte de 20 à 40 s + nom du commerce + ville + lien vers son site). **Ne rien inventer** : tant qu'il n'y a pas de vrais clients, masquer la section.
+3. **Bandeau défilant** : retirer « Join the businesses that stopped being invisible » tant qu'il n'y a pas de clients à montrer.
+4. **Démo vidéo** : la seule démo est un restaurant fictif (Bella Napoli). La remplacer par un vrai site client dès qu'il y en a un.
