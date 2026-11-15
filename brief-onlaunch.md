@@ -9,35 +9,55 @@ Règle générale : **ne jamais inventer** de témoignages, de clients, de logos
 ## 1. La nouvelle offre (résumé)
 
 - **$0 upfront.** Le client voit sa page d'accueil avant de payer quoi que ce soit.
-- **2 formules seulement :** Pro et Growth.
-- **Paiement mensuel ou annuel** (annuel = 2 mois offerts), avec un bouton pour basculer.
+- **2 formules :** Pro (97 $/mois) et Growth (159 $/mois).
+- **Paiement mensuel ou annuel** (annuel = 2 mois offerts), avec un interrupteur qui affiche les montants exacts.
 - **Avant paiement :** page d'accueil gratuite + 2 tours de modifications. Aperçu valable 7 jours.
-- **Après 12 mois payés, le site appartient au client.**
-- **Modifications encadrées** (nombre de demandes par mois, délais clairs), plus d'« illimité ».
+- **Modifications encadrées :** Pro 2 demandes/mois sous 48h, Growth 8 demandes/mois sous 24h.
+- **Boutons Réserver / Commander / Appeler / Itinéraire inclus dans les deux formules** (liens vers l'outil que le client utilise déjà).
+- **Optimisation de la fiche Google Maps : seulement dans Growth.**
+- **Support 7 jours sur 7 dans les deux formules** (pas de « support prioritaire »).
+- **Le nom de domaine appartient toujours au client. Après 12 mois, le site aussi** (détails en section 6).
 - **Rapport mensuel des résultats** envoyé sur WhatsApp ou par email.
+- **Pas de limite de pages** affichée (ne pas mentionner de nombre de pages).
 
 ---
 
 ## 2. Section Pricing
 
-### 2.1 Bouton Mensuel / Annuel
+### 2.1 Interrupteur Mensuel / Annuel
 
-Au-dessus des deux cartes, un sélecteur à deux options :
+Au-dessus des deux cartes, à droite du titre « Pricing. », un interrupteur (toggle) :
 
-`[ Monthly ]  [ Yearly · 2 months free ]`
+`Monthly  ( ◯━ )  Yearly   2 months free`
 
-- Par défaut : **Monthly** sélectionné.
-- Le prix affiché reste **toujours un prix par mois**. En annuel, afficher le prix mensuel équivalent + une ligne discrète avec le total facturé.
-- Le sélecteur doit fonctionner avec le sélecteur de devise existant (USD, etc.) : convertir les deux prix.
+- « 2 months free » en couleur d'accent du site, à côté du mot Yearly, visible même quand Monthly est sélectionné (pour donner envie de cliquer).
+- Par défaut : **Monthly**.
+- Le changement de prix doit être animé (fondu ou défilement des chiffres), sans recharger la page.
+- Doit fonctionner avec le sélecteur de devise existant : tous les montants ci-dessous doivent être convertis.
 
-| Formule | Monthly | Yearly (affiché) | Ligne sous le prix en annuel |
-|---|---|---|---|
-| Pro | $97 / month | **$81 / month** | `Billed $970 yearly · 2 months free` |
-| Growth | $159 / month | **$132 / month** | `Billed $1,590 yearly · 2 months free` |
+### 2.2 Affichage du prix selon le mode
 
-En mode annuel, afficher un petit badge sur chaque carte : `Save $194` (Pro) / `Save $318` (Growth).
+**En mode Monthly :**
 
-### 2.2 Contenu des cartes
+| | Pro | Growth |
+|---|---|---|
+| Prix | **$97** /month | **$159** /month |
+| Ligne en dessous | `Billed monthly · cancel anytime` | `Billed monthly · cancel anytime` |
+| Bouton | `Get my free website` | `Get my free website` |
+
+**En mode Yearly :**
+
+| | Pro | Growth |
+|---|---|---|
+| Prix | ~~$97~~ **$81** /mo, billed yearly | ~~$159~~ **$132** /mo, billed yearly |
+| Ligne en dessous | `$970 billed once a year` | `$1,590 billed once a year` |
+| Badge dans le bouton | `−17% · Save $194` | `−17% · Save $318` |
+
+- L'ancien prix mensuel est **barré**, à gauche du nouveau prix, plus petit et grisé.
+- Le badge `−17% · Save $X` est une petite pastille colorée **à l'intérieur du bouton**, à droite du texte.
+- Les montants exacts : Pro 970 $/an (= 80,83 $/mois, afficher 81 $), Growth 1 590 $/an (= 132,50 $/mois, afficher 132 $).
+
+### 2.3 Contenu des cartes
 
 **Pro** (garder le badge "Most popular")
 > Everything a local business needs to look professional and get found.
@@ -46,23 +66,28 @@ En mode annuel, afficher un petit badge sur chaque carte : `Save $194` (Pro) / `
 - Hosting, SSL & daily backups
 - 2 change requests per month, done within 48h
 - 3 languages
+- Booking, ordering, call & directions buttons
 - Built to be found on Google
 - Monthly results report
-- Yours after 12 months
+- Support 7 days a week
+- Your website is yours after 12 months
 - No contract, cancel anytime
 
 **Growth**
-> For businesses that update often or take bookings online.
+> For businesses that change often: new menus, seasonal promos, events.
 
 - Everything in Pro
 - 8 change requests per month, done within 24h
-- Online booking or ordering
 - 5 languages
-- Priority support
+- Google Maps listing optimized
+- Support 7 days a week
 - No contract, cancel anytime
 
+Petite info-bulle (icône ⓘ) à côté de « Google Maps listing optimized » :
+> We link your new website to your Google Maps listing and update your hours, photos, categories and description, so you look great when people search nearby.
+
 Texte sous les cartes (petit) :
-> A change request is one message with up to 5 small updates (a price, a photo, opening hours, a promo…). New pages, new features or a redesign are quoted separately. Need more requests? $15 per extra request.
+> A change request is one message with up to 5 small updates (a price, a photo, opening hours, a promo…). New features or a redesign are quoted separately. Need more requests? $15 per extra request.
 
 Texte au-dessus des cartes (remplace le bandeau actuel) :
 > ✓ You see your homepage before you pay anything. Don't love it? You owe nothing.
@@ -106,7 +131,7 @@ Ancien texte à supprimer : *« Want adjustments? As many as you need, until you
 Nouveau texte :
 > **We build it.** In 3 days you get a link to your new homepage. Want changes? You get 2 rounds of adjustments to make it right. Love it? We build the rest and put it online.
 
-### 4.2 Étape 3 (ajuster)
+### 4.2 Étape 3
 
 > **You're online.** Approve it, pay your first month, and we finish your website and put it live on your own domain. New price, new photo, new promo? Send us one message.
 
@@ -116,15 +141,44 @@ Remplacer `Live in 3 days` par `Your preview in 3 days`. Garder `Designed & buil
 
 ### 4.4 Formulaire (les 8 questions)
 
-- Vérifier que le formulaire demande : **logo, photos, et 1 ou 2 sites que le client aime** (inspiration). Ajouter ce qui manque.
+- Vérifier que le formulaire demande : **logo, photos, et 1 ou 2 sites que le client aime** (inspiration), ainsi que **l'outil de réservation ou de commande qu'il utilise** (s'il en a un). Ajouter ce qui manque.
 - Ajouter une **case à cocher obligatoire** juste avant l'envoi :
-  > ☐ I understand the plan is $97/month (or $81/month yearly), paid only once I approve my website.
+  > ☐ I understand the plan starts at $97/month (or $81/month billed yearly), paid only once I approve my website.
 - Message de confirmation après envoi :
   > Thanks! You'll receive your homepage preview within 3 days. You'll then have 2 rounds of adjustments and 7 days to decide.
 
 ---
 
-## 5. FAQ (questions à modifier ou ajouter)
+## 5. Section « Everything your business needs online. Included. »
+
+- Carte **Booking & contact** : garder, elle correspond maintenant aux deux formules. Préciser :
+  > Call, book, order or get directions in one tap, connected to the tool you already use (TheFork, Fresha, Uber Eats, Calendly…).
+- Carte **Easy changes** : remplacer « Unlimited changes on the Growth plan. » par :
+  > 2 requests a month on Pro, 8 on Growth.
+- Carte **Found on Google** : ne pas promettre l'optimisation de la fiche Google Maps ici (elle est réservée à Growth). Texte :
+  > Built the way Google likes it: fast, mobile-friendly, with the right structure for your business and your area.
+
+---
+
+## 6. Propriété du site et nom de domaine
+
+### 6.1 Comment ça fonctionne (à appliquer partout : FAQ, CGU)
+
+- **Nom de domaine :** onlaunch l'achète et le paie pour le client, **au nom du client**. Si le client part, à n'importe quel moment, onlaunch lui transfère le domaine **gratuitement** (procédure de transfert standard via un code d'autorisation).
+- **Avant 12 mois de paiement :** si le client part, le site est mis hors ligne. Il garde son domaine, ses textes, ses photos et son logo.
+- **Après 12 mois de paiement :** si le client part, il reçoit **une copie complète des fichiers de son site** (archive ZIP) et onlaunch l'aide à le mettre en ligne chez l'hébergeur de son choix (un appel ou un guide simple). Le site continue donc d'exister sans onlaunch. Les modifications, le support et la maintenance s'arrêtent.
+
+### 6.2 FAQ « Who owns the website? » (remplace la réponse actuelle)
+
+> Your domain name, your photos and your texts are always yours. We register your domain in your name, and if you ever leave, we transfer it to you for free. After 12 months on any plan, the website itself is yours too: if you leave, we hand you all your website files and help you put them online wherever you want.
+
+### 6.3 FAQ « Can I cancel? » (remplace la réponse actuelle)
+
+> Yes, anytime. Monthly plans stop at the end of the current month. Yearly plans stay active until the end of the paid year and are not refunded. Your domain is always transferred to you for free. Leave before 12 months and the website goes offline. Leave after 12 months and you take your website with you.
+
+---
+
+## 7. Autres questions de la FAQ
 
 **Modifier — "Is the website really free?"**
 > Yes. We design your homepage for free and you only start paying once you've seen it and you love it. The monthly plan covers hosting, security, backups, changes and support. No contract.
@@ -135,43 +189,43 @@ Remplacer `Live in 3 days` par `Your preview in 3 days`. Garder `Designed & buil
 **Ajouter — "What if I want changes before paying?"**
 > Your homepage comes with 2 free rounds of adjustments. Just send everything you'd like to change in one message. Your preview stays available for 7 days. Once you approve it, we finish the rest of your website, and adjustments are included until it goes live.
 
-**Modifier — "Who owns the website?"**
-> Your domain, your photos and your texts are always yours. After 12 months on any plan, the website itself is yours too: if you ever leave, we hand you a copy of your website files so you can host it anywhere.
-
-**Modifier — "Can I cancel?"**
-> Yes, anytime. Monthly plans stop at the end of the current month. Yearly plans stay active until the end of the paid year and are not refunded. If you leave before 12 months, the website goes offline, but your domain, texts and photos stay yours. After 12 months, you leave with your website.
-
 **Ajouter — "How do changes work?"**
 > Send us a message on WhatsApp with what you'd like to update. One message can include up to 5 small updates (a price, a photo, opening hours, a promo…). Pro includes 2 requests per month, done within 48h. Growth includes 8 requests per month, done within 24h. Extra requests are $15 each.
 
 **Ajouter — "What do I get every month?"**
-> Hosting, security, backups, your change requests, support, and a short monthly report: how many people visited your website, called you, asked for directions or booked.
+> Hosting, security, backups, your change requests, support 7 days a week, and a short monthly report: how many people visited your website, called you, asked for directions or booked.
+
+**Ajouter — "Is yearly billing worth it?"**
+> Yearly billing gives you 2 months free: $970 instead of $1,164 on Pro, $1,590 instead of $1,908 on Growth. It's paid once a year and not refunded if you cancel during the year.
 
 ---
 
-## 6. Section « We only win when you win »
+## 8. Section « We only win when you win »
 
 Ajouter une phrase à la fin du texte :
 > And after 12 months, your website is yours. We'd rather keep you because we're useful, not because you're stuck.
 
 ---
 
-## 7. Conditions générales (page /terms)
+## 9. Conditions générales (page /terms)
 
 Mettre à jour pour que ce soit cohérent avec la nouvelle offre :
 
 - **Article 2 (Free design and build)** : la gratuité couvre la page d'accueil + 2 tours de modifications. L'aperçu reste disponible 7 jours.
 - **Article 3 (Subscription)** : ajouter le paiement annuel (2 mois offerts, payé d'avance, non remboursable, résiliable pour l'année suivante).
-- **Article 4 (Cancel)** : avant 12 mois, le site est mis hors ligne à la résiliation. Après 12 mois de paiement cumulé, le client reçoit une copie des fichiers de son site.
-- **Article 5 (Changes)** : remplacer « Growth: unlimited changes » par le système de demandes : Pro 2/mois sous 48h, Growth 8/mois sous 24h, une demande = un message avec jusqu'à 5 petites mises à jour, $15 par demande supplémentaire, les demandes non utilisées ne se reportent pas.
+- **Article 4 (Cancel)** : avant 12 mois de paiement cumulé, le site est mis hors ligne à la résiliation. Après 12 mois, le client reçoit une copie complète des fichiers de son site et une aide pour le remettre en ligne ailleurs.
+- **Article 5 (Changes)** : remplacer « Growth: unlimited changes » par : Pro 2 demandes/mois sous 48h, Growth 8 demandes/mois sous 24h, une demande = un message avec jusqu'à 5 petites mises à jour, 15 $ par demande supplémentaire, les demandes non utilisées ne se reportent pas. Les nouvelles fonctionnalités et les refontes sont facturées à part.
+- **Article 6 (Support)** : support 7 jours sur 7 pour les deux formules.
+- **Article 8 (Domain name)** : le domaine est enregistré par onlaunch au nom du client et payé par onlaunch tant que l'abonnement est actif. En cas de départ, à tout moment, il est transféré gratuitement au client.
+- **Nouvel article (Google Maps listing, Growth uniquement)** : onlaunch met à jour la fiche Google Maps existante du client (lien vers le site, horaires, photos, catégories, description), avec l'accès donné par le client. onlaunch ne garantit pas le classement sur Google Maps.
 
 ---
 
-## 8. Autres corrections sur le site
+## 10. Autres corrections sur le site
 
 1. **Domaine** : mettre le site sur `onlaunch.io` (le domaine de l'email) au lieu de `onlaunch-io.netlify.app`. Mettre à jour `og:url` et l'URL canonique.
 2. **Badge « Powered by Netlify »** : il apparaît sur toutes les pages, y compris le formulaire. Il est injecté par Netlify (script `/.netlify/scripts/hud`), pas par le code du site : à désactiver dans les réglages Netlify.
-3. **Aucun outil de mesure installé** : ajouter un outil d'analyse (Plausible ou Google Analytics 4) avec des événements sur : début du formulaire, envoi du formulaire, clic WhatsApp, clic sur un bouton de prix. Sans ça, impossible de savoir ce qui convertit.
+3. **Aucun outil de mesure installé** : ajouter un outil d'analyse (Plausible ou Google Analytics 4) avec des événements sur : début du formulaire, envoi du formulaire, clic WhatsApp, clic sur un bouton de prix, bascule Monthly/Yearly. Sans ça, impossible de savoir ce qui convertit.
 4. **Section « Our work » / preuve sociale** : créer une section entre le tableau comparatif et « Three steps » pour afficher de vrais sites clients (capture + lien + nom du commerce + une phrase du client). **Ne rien inventer** : tant qu'il n'y a pas de vrais clients, masquer la section.
 5. **Section « Who's behind onlaunch »** : petite section avec photo, prénom et 2 lignes de présentation du fondateur. Contenu `[À REMPLIR]`.
 6. **Bandeau défilant** : retirer « Join the businesses that stopped being invisible » tant qu'il n'y a pas de clients à montrer.
