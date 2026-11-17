@@ -107,7 +107,7 @@ window.I18N = {
     "t.occasion": "Occasion", "t.notes": "Requests",
     "done.title": "Your request is ready", "done.text": "Tap “Send on WhatsApp” to send your request to our team. We'll reply with the deposit details — your reservation is confirmed once the deposit has been paid.",
     "done.titleSent": "Request received — thank you", "done.textSent": "Our team will contact you shortly with the deposit details. Your reservation is confirmed once the deposit has been paid.",
-    "done.wa": "Send on WhatsApp", "done.cal": "Add to calendar", "done.close": "Done",
+    "done.wa": "Send on WhatsApp", "done.pay": "Pay the deposit", "done.textPay": "Pay your deposit securely online with Stripe to confirm your reservation, then send us your request on WhatsApp. Your reservation is confirmed once the deposit has been paid.", "done.cal": "Add to calendar", "done.close": "Done",
     // Messages sent to the restaurant team are always written in English.
     "wa.booking": "Hello Smile Bar! I'd like to book a table.", "wa.group": "Hello Smile Bar! I'd like to organise a private event / group booking.", "wa.hello": "Hello Smile Bar!",
     "wa.cancel": "Hello Smile Bar, I'd like to cancel my reservation",
@@ -219,7 +219,7 @@ window.I18N = {
     "t.occasion": "Повод", "t.notes": "Пожелания",
     "done.title": "Ваш запрос готов", "done.text": "Нажмите «Отправить в WhatsApp», чтобы передать запрос нашей команде. Мы пришлём реквизиты для депозита — бронь подтверждается после его оплаты.",
     "done.titleSent": "Запрос получен — спасибо", "done.textSent": "Наша команда скоро свяжется с вами и пришлёт реквизиты для депозита. Бронь подтверждается после его оплаты.",
-    "done.wa": "Отправить в WhatsApp", "done.cal": "Добавить в календарь", "done.close": "Готово",
+    "done.wa": "Отправить в WhatsApp", "done.pay": "Оплатить депозит", "done.textPay": "Оплатите депозит онлайн через Stripe — это безопасно — и отправьте нам запрос в WhatsApp. Бронь подтверждается после оплаты депозита.", "done.cal": "Добавить в календарь", "done.close": "Готово",
   },
 
   th: {
@@ -328,6 +328,6 @@ window.I18N = {
     "t.occasion": "โอกาส", "t.notes": "คำขอ",
     "done.title": "คำขอของคุณพร้อมแล้ว", "done.text": "แตะ “ส่งทาง WhatsApp” เพื่อส่งคำขอให้ทีมงานของเรา เราจะแจ้งรายละเอียดการชำระเงินมัดจำ การจองจะได้รับการยืนยันเมื่อชำระมัดจำแล้ว",
     "done.titleSent": "ได้รับคำขอแล้ว ขอบคุณ", "done.textSent": "ทีมงานจะติดต่อกลับพร้อมรายละเอียดการชำระเงินมัดจำในไม่ช้า การจองจะได้รับการยืนยันเมื่อชำระมัดจำแล้ว",
-    "done.wa": "ส่งทาง WhatsApp", "done.cal": "เพิ่มลงปฏิทิน", "done.close": "เสร็จสิ้น",
+    "done.wa": "ส่งทาง WhatsApp", "done.pay": "ชำระเงินมัดจำ", "done.textPay": "ชำระเงินมัดจำออนไลน์อย่างปลอดภัยผ่าน Stripe แล้วส่งคำขอจองให้เราทาง WhatsApp การจองจะได้รับการยืนยันเมื่อชำระมัดจำแล้ว", "done.cal": "เพิ่มลงปฏิทิน", "done.close": "เสร็จสิ้น",
   },
 };

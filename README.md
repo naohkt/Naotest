@@ -20,3 +20,13 @@ directly (email, spreadsheet, your own API), set `bookingEndpoint` in
 ## Run locally
 
     python3 -m http.server 8000
+
+## Deposit payment (Stripe)
+
+Create a Payment Link in the Stripe dashboard (Payment Links → Create link,
+product "Reservation deposit", currency THB) and paste its URL into
+`stripeDepositLink` in `assets/js/app.js`. A "Pay the deposit" button then
+appears at the end of the booking; it passes the booking reference
+(`client_reference_id`, e.g. `SB-AB12C`) and the guest's email to Stripe, so each
+payment can be matched to its reservation in the dashboard. Leave it empty to
+hide the button.

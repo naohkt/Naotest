@@ -685,3 +685,8 @@ html[lang="th"] .policy strong { font-size: .82rem; letter-spacing: .04em; }
   .note { font-size: .9rem; padding: 14px; }
   .reserve__fire { margin-top: 0; }
 }
+
+/* Stripe deposit */
+[data-pay-deposit][hidden] { display: none; }
+.mybooking__pay { font-size: .66rem; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); border-bottom: 1px solid currentColor; }
+html[lang="th"] .mybooking__pay { letter-spacing: .04em; font-size: .82rem; }

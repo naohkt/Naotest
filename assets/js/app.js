@@ -16,6 +16,10 @@
     // Google Apps Script…) to receive bookings directly. When empty, the
     // request is sent to the restaurant on WhatsApp.
     bookingEndpoint: "",
+    // Stripe Payment Link for the reservation deposit
+    // (Stripe dashboard → Payment Links → Create link), e.g.
+    // "https://buy.stripe.com/xxxxxxxx". Leave empty to hide the button.
+    stripeDepositLink: "",
     firstSeating: 11 * 60, lastSeating: 22 * 60 + 30, step: 30,
     maxGuests: 19, daysAhead: 120,
     // Fire Show nights (0 = Sunday … 6 = Saturday): no reservations between
@@ -91,6 +95,17 @@
 
   /* ---------- Live bits ---------- */
   const wa = (text) => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(text)}`;
+  // Stripe Payment Link carrying the booking reference and email, so each
+  // payment can be matched to its reservation in the Stripe dashboard.
+  function depositUrl(b) {
+    if (!CONFIG.stripeDepositLink) return "";
+    try {
+      const u = new URL(CONFIG.stripeDepositLink);
+      u.searchParams.set("client_reference_id", b.ref);
+      if (b.email) u.searchParams.set("prefilled_email", b.email);
+      return u.toString();
+    } catch { return ""; }
+  }
   function updateLive() {
     const n = now();
     const open = n.mins >= CONFIG.open && n.mins < CONFIG.close;
@@ -440,7 +455,9 @@
       if (b.occasion !== "none") lines.push(`Occasion: ${tEn("o." + b.occasion)}`);
       if (b.notes) lines.push(`Requests: ${b.notes}`);
       lines.push(`Guest language: ${String(b.lang).toUpperCase()}`);
-      lines.push("", "I understand the reservation is confirmed once the deposit is paid. Please send me the deposit details.");
+      lines.push("", CONFIG.stripeDepositLink
+        ? `I am paying the deposit online with Stripe (reference ${b.ref}).`
+        : "I understand the reservation is confirmed once the deposit is paid. Please send me the deposit details.");
       return lines.join("\n");
     },
     done(b) {
@@ -448,6 +465,15 @@
       $("[data-done-text]").textContent = b.sent ? t("done.textSent") : t("done.text");
       $("[data-done-ticket]").innerHTML = this.ticket(b, b.ref);
       $("[data-done-whatsapp]").href = wa(this.message(b));
+      const pay = depositUrl(b), btn = $("[data-pay-deposit]");
+      btn.hidden = !pay;
+      if (pay) {
+        btn.href = pay;
+        $("[data-done-text]").textContent = t("done.textPay");
+        $("[data-done-whatsapp]").classList.replace("pill--accent", "pill--line");
+      } else {
+        $("[data-done-whatsapp]").classList.replace("pill--line", "pill--accent");
+      }
     },
     async submit() {
       const b = { ...this.data(), ref: "SB-" + Math.random().toString(36).slice(2, 7).toUpperCase(), lang, createdAt: new Date().toISOString(), sent: false };
@@ -513,7 +539,7 @@
     const wrap = $(".mybookings"), td = today();
     const list = store.get("smile.bookings", []).filter((b) => b.date >= td).sort((a, b) => (a.date + pad(a.time)).localeCompare(b.date + pad(b.time)));
     wrap.hidden = !list.length;
-    $(".mybookings__list").innerHTML = list.map((b) => `<li class="mybooking"><strong>${esc(fmtDate(b.date))} · ${fmtTime(b.time)}</strong><span>${guestsLabel(b.guests)}</span><span class="ref">${esc(b.ref)}</span><button type="button" data-cancel="${esc(b.ref)}">${esc(t("res.cancel"))}</button></li>`).join("");
+    $(".mybookings__list").innerHTML = list.map((b) => `<li class="mybooking"><strong>${esc(fmtDate(b.date))} · ${fmtTime(b.time)}</strong><span>${guestsLabel(b.guests)}</span><span class="ref">${esc(b.ref)}</span>${depositUrl(b) ? `<a class="mybooking__pay" href="${esc(depositUrl(b))}" target="_blank" rel="noopener">${esc(t("done.pay"))}</a>` : ""}<button type="button" data-cancel="${esc(b.ref)}">${esc(t("res.cancel"))}</button></li>`).join("");
   }
   $(".mybookings__list").addEventListener("click", (e) => {
     const btn = e.target.closest("[data-cancel]"); if (!btn) return;
