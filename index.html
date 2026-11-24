@@ -6,7 +6,7 @@
 <title>Trattoria Luca Cinì · Italian Restaurant in Phuket, Blue Tree</title>
 <meta name="description" content="Fresh homemade pasta, Roman-style pizza and a serious Italian wine list at Blue Tree, Phuket. Chef Bruna's trattoria. Weekly events, wine dinners and live jazz.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#0D0908">
+<meta name="theme-color" content="#F2EDE6">
 <meta property="og:type" content="restaurant.restaurant">
 <meta property="og:title" content="Trattoria Luca Cinì · Blue Tree, Phuket">
 <meta property="og:description" content="Fresh homemade pasta, Roman-style pizza and Italian wines by Chef Bruna.">
@@ -15,7 +15,7 @@
 <link rel="apple-touch-icon" href="assets/icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/poster-pizza.webp">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
@@ -25,7 +25,6 @@
 </head>
 <body>
 
-<!-- preloader -->
 <div class="loader" id="loader" aria-hidden="true">
   <div class="loader-in">
     <img src="assets/logo-light.png" alt="" width="600" height="312">
@@ -36,27 +35,28 @@
 <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor-dot"></span><span class="cursor-label" id="cursorLabel"></span></div>
 <div class="progress" id="progress" aria-hidden="true"></div>
 
-<!-- nav -->
+<!-- floating pill nav -->
 <header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="Trattoria Luca Cinì, home">
-    <span class="brand-name">Luca Cinì</span>
-    <span class="brand-by" data-i="n_by">by Chef Bruna</span>
-  </a>
-  <nav class="nav-links" aria-label="Primary">
-    <a href="#story" data-i="n_story">Story</a>
-    <a href="#menu" data-i="n_menu">Menu</a>
-    <a href="#events" data-i="n_events">Events</a>
-    <a href="#gallery" data-i="n_gal">Gallery</a>
-    <a href="#visit" data-i="n_visit">Visit</a>
-  </nav>
-  <div class="nav-right">
-    <div class="lang" data-lang><button data-l="en" aria-label="English">EN</button><span>/</span><button data-l="ru" aria-label="Русский">RU</button></div>
-    <a class="btn btn-sm btn-light wa" href="https://wa.me/66922750638" target="_blank" rel="noopener" data-magnetic><span class="btn-t" data-i="reserve">Reserve</span></a>
-    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  <div class="nav-pill">
+    <a class="brand" href="#top" aria-label="Trattoria Luca Cinì, home">
+      <span class="brand-mark">LC</span>
+      <span class="brand-name">Luca Cinì<small data-i="n_by">by Chef Bruna</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#story" data-i="n_story">Story</a>
+      <a href="#menu" data-i="n_menu">Menu</a>
+      <a href="#events" data-i="n_events">Events</a>
+      <a href="#gallery" data-i="n_gal">Gallery</a>
+      <a href="#visit" data-i="n_visit">Visit</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang" data-lang><button data-l="en" aria-label="English">EN</button><button data-l="ru" aria-label="Русский">RU</button></div>
+      <a class="btn btn-sm btn-wine wa" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span class="btn-t" data-i="reserve">Reserve</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+    </div>
   </div>
 </header>
 
-<!-- mobile menu -->
 <div class="mnav" id="mnav" aria-hidden="true">
   <nav class="mnav-links">
     <a href="#story"><small>01</small><span data-i="n_story">Story</span></a>
@@ -66,7 +66,7 @@
     <a href="#visit"><small>05</small><span data-i="n_visit">Visit</span></a>
   </nav>
   <div class="mnav-foot">
-    <div class="lang" data-lang><button data-l="en">EN</button><span>/</span><button data-l="ru">RU</button></div>
+    <div class="lang" data-lang><button data-l="en">EN</button><button data-l="ru">RU</button></div>
     <a href="tel:+66922750638">+66 92 275 0638</a>
     <span class="status" data-status></span>
   </div>
@@ -76,115 +76,136 @@
 
   <!-- HERO -->
   <section class="hero" id="hero">
-    <div class="hero-media" id="heroMedia">
+    <div class="hero-frame" id="heroMedia">
       <video class="clip is-on" muted playsinline preload="auto" poster="assets/poster-pizza.webp" data-src="film-pizza"></video>
       <video class="clip" muted playsinline preload="none" poster="assets/poster-pasta.webp" data-src="film-pasta"></video>
       <video class="clip" muted playsinline preload="none" poster="assets/poster-guests.webp" data-src="film-guests"></video>
       <div class="hero-shade"></div>
     </div>
     <div class="hero-content" id="heroContent">
-      <p class="eyebrow eyebrow-light hero-eyebrow" data-hero-fade><span class="flag"><i></i><i></i><i></i></span><span data-i="h_pre">Blue Tree · Phuket</span></p>
+      <div class="hero-chips" data-hero-fade>
+        <span class="chip chip-glass"><span class="flag"><i></i><i></i><i></i></span><span data-i="h_pre">Blue Tree · Phuket</span></span>
+        <span class="chip chip-glass"><span class="status" data-status></span></span>
+      </div>
       <h1 class="display hero-title" data-split data-i="h1" data-h>Benvenuti,<br><em>real Italian</em><br>in Phuket.</h1>
-      <div class="hero-side" data-hero-fade>
-        <p class="hero-sub" data-i="h_sub">Fresh homemade pasta, Roman-style pizza and a serious Italian wine list, cooked by Chef Bruna.</p>
-        <div class="hero-cta">
-          <a class="btn btn-wine wa" href="https://wa.me/66922750638" target="_blank" rel="noopener" data-magnetic><span class="btn-t" data-i="reserve_t">Reserve a table</span><span class="btn-ar">→</span></a>
-          <a class="link-u" href="#menu"><span data-i="see_menu">Discover the menu</span></a>
+      <div class="hero-row">
+        <div class="hero-side" data-hero-fade>
+          <p class="hero-sub" data-i="h_sub">Fresh homemade pasta, Roman-style pizza and a serious Italian wine list, cooked by Chef Bruna.</p>
+          <div class="hero-cta">
+            <a class="btn btn-cream wa" href="https://wa.me/66922750638" target="_blank" rel="noopener" data-magnetic><span class="btn-t" data-i="reserve_t">Reserve a table</span><span class="btn-ar">↗</span></a>
+            <a class="btn btn-glass" href="#menu"><span class="btn-t" data-i="see_menu">Discover the menu</span></a>
+          </div>
+        </div>
+        <div class="hero-reel" id="heroReel" data-hero-fade>
+          <button data-k="0" aria-label="Pizza"><img src="assets/poster-pizza.webp" alt=""><span data-i="h_r1">Pizza</span><i><b></b></i></button>
+          <button data-k="1" aria-label="Pasta"><img src="assets/poster-pasta.webp" alt=""><span data-i="h_r2">Pasta</span><i><b></b></i></button>
+          <button data-k="2" aria-label="Amici"><img src="assets/poster-guests.webp" alt=""><span data-i="h_r3">Amici</span><i><b></b></i></button>
         </div>
       </div>
-    </div>
-    <div class="hero-bottom" data-hero-fade>
-      <span class="status" data-status></span>
-      <div class="hero-reel" id="heroReel">
-        <button data-k="0"><span data-i="h_r1">Pizza</span><i><b></b></i></button>
-        <button data-k="1"><span data-i="h_r2">Pasta</span><i><b></b></i></button>
-        <button data-k="2"><span data-i="h_r3">Amici</span><i><b></b></i></button>
-      </div>
-      <span class="scroll-hint"><span data-i="scroll">Scroll</span><i></i></span>
     </div>
   </section>
 
   <!-- MANIFESTO -->
-  <section class="manifesto paper" id="story">
+  <section class="manifesto" id="story">
     <div class="wrap">
-      <p class="eyebrow" data-reveal><span class="num">01</span><span data-i="s_eye">Our story</span></p>
-      <p class="manifesto-text display" id="manifesto" data-i="s_l" data-h>Classic Italian cuisine, prepared the way it should be. Fresh pasta, homemade sauces and recipes shared around Italian family tables for <em>generations.</em></p>
+      <span class="tag" data-reveal><b>01</b><span data-i="s_eye">Our story</span></span>
+      <p class="manifesto-text" id="manifesto" data-i="s_l" data-h>Classic Italian cuisine, prepared the way it should be. Fresh pasta, homemade sauces and recipes shared around Italian family tables for <em>generations.</em></p>
     </div>
   </section>
 
-  <!-- STORY -->
-  <section class="story paper">
-    <div class="wrap story-grid">
-      <figure class="story-fig img-reveal" data-cursor="Fresca">
-        <div class="img-in"><img src="assets/pasta.webp" alt="Fresh handmade pasta and ravioli on a wooden board" width="1400" height="1049" loading="lazy" data-parallax></div>
-        <figcaption data-i="s_cap">Fresh pasta, made daily</figcaption>
+  <!-- STORY BENTO -->
+  <section class="story">
+    <div class="wrap bento">
+      <figure class="b-card b-img img-reveal" data-cursor="Fresca">
+        <div class="img-in"><img src="assets/pasta.webp" alt="Fresh handmade pasta and ravioli on a wooden board" width="1400" height="1049" loading="lazy" data-parallax style="object-position:50% 80%"></div>
+        <figcaption class="chip chip-glass" data-i="s_cap">Fresh pasta, made daily</figcaption>
       </figure>
-      <div class="story-text">
-        <h2 class="display h2" data-split data-i="s_h" data-h>Italian food is about <em>sharing moments.</em></h2>
-        <p data-reveal data-i="s_p1">Our kitchen is led by Chef Bruna, whose passion for authentic cooking can be felt in every dish. Her approach is simple: quality ingredients, respect for tradition, and cooking with heart.</p>
-        <p data-reveal data-i="s_p2">Luca and Chef Bruna have moved to Blue Tree, opening a new chapter: a wood-fired pizza oven with Pizza Chef Alex making thin, crispy Roman-style pizzas, and a green outdoor terrace, away from the traffic, with parking always available.</p>
-        <p data-reveal data-i="s_p3">With over 25 years in the wine industry, Luca presents a wide selection of Italian wines from the finest regions and producers across Italy.</p>
-        <div class="facts">
-          <div data-reveal><b><span data-count="25">25</span>+</b><span data-i="f1">Years in wine</span></div>
-          <div data-reveal><b><span data-count="3">3</span> h</b><span data-i="f2">Slow-cooked ragù</span></div>
-          <div data-reveal><b><span data-count="100">100</span>%</b><span data-i="f3">Fresh homemade pasta</span></div>
+      <div class="b-card b-text" data-reveal>
+        <h2 class="display h3" data-split data-i="s_h" data-h>Italian food is about <em>sharing moments.</em></h2>
+        <div class="b-text-body">
+          <p data-i="s_p1">Our kitchen is led by Chef Bruna, whose passion for authentic cooking can be felt in every dish. Her approach is simple: quality ingredients, respect for tradition, and cooking with heart.</p>
+          <p data-i="s_p2">Luca and Chef Bruna have moved to Blue Tree, opening a new chapter: a wood-fired pizza oven with Pizza Chef Alex making thin, crispy Roman-style pizzas, and a green outdoor terrace, away from the traffic, with parking always available.</p>
         </div>
+      </div>
+      <div class="b-card b-wine" data-reveal>
+        <b class="stat"><span data-count="25">25</span>+</b>
+        <span class="stat-l" data-i="f1">Years in wine</span>
+        <p data-i="s_p3">With over 25 years in the wine industry, Luca presents a wide selection of Italian wines from the finest regions and producers across Italy.</p>
+      </div>
+      <div class="b-card b-dark" data-reveal>
+        <b class="stat"><span data-count="3">3</span>h</b>
+        <span class="stat-l" data-i="f2">Slow-cooked ragù</span>
+      </div>
+      <div class="b-card b-blush" data-reveal>
+        <b class="stat"><span data-count="100">100</span>%</b>
+        <span class="stat-l" data-i="f3">Fresh homemade pasta</span>
       </div>
     </div>
   </section>
 
-  <!-- PILLARS -->
-  <section class="pillars paper" id="pillars">
+  <!-- STACKING CARDS -->
+  <section class="stack-sec" id="pillars">
     <div class="wrap">
-      <p class="eyebrow" data-reveal><span class="num">02</span><span data-i="p_eye">The house</span></p>
-      <ul class="pillar-list">
-        <li class="pillar" data-img="assets/pasta.webp" data-reveal>
-          <span class="pillar-n">I</span>
-          <h3 class="display" data-i="c1h" data-h>Fresh <em>pasta</em></h3>
-          <p data-i="c1p">Tagliatelle, ravioli and gnocchi made by hand every day.</p>
-          <img class="pillar-thumb" src="assets/pasta.webp" alt="" loading="lazy">
-        </li>
-        <li class="pillar" data-img="assets/pizza.webp" data-reveal>
-          <span class="pillar-n">II</span>
-          <h3 class="display" data-i="c2h" data-h>Roman <em>pizza</em></h3>
-          <p data-i="c2p">Thin and crispy, from our new pizza oven.</p>
-          <img class="pillar-thumb" src="assets/pizza.webp" alt="" loading="lazy">
-        </li>
-        <li class="pillar" data-img="assets/guests.webp" data-reveal>
-          <span class="pillar-n">III</span>
-          <h3 class="display" data-i="c3h" data-h>Italian <em>wines</em></h3>
-          <p data-i="c3p">A wide selection from the finest regions of Italy.</p>
-          <img class="pillar-thumb" src="assets/guests.webp" alt="" loading="lazy">
-        </li>
-      </ul>
+      <div class="sec-head sec-head-row">
+        <span class="tag" data-reveal><b>02</b><span data-i="p_eye">The house</span></span>
+      </div>
+      <div class="stack">
+        <article class="s-card s-1">
+          <div class="s-txt">
+            <span class="s-n">01</span>
+            <h3 class="display" data-i="c1h" data-h>Fresh <em>pasta</em></h3>
+            <p data-i="c1p">Tagliatelle, ravioli and gnocchi made by hand every day.</p>
+            <a class="btn btn-ink" href="#menu" data-tab="pasta"><span class="btn-t" data-i="see_menu">Discover the menu</span><span class="btn-ar">→</span></a>
+          </div>
+          <div class="s-img"><video muted loop playsinline preload="none" poster="assets/poster-pasta.webp" data-src="film-pasta"></video></div>
+        </article>
+        <article class="s-card s-2">
+          <div class="s-txt">
+            <span class="s-n">02</span>
+            <h3 class="display" data-i="c2h" data-h>Roman <em>pizza</em></h3>
+            <p data-i="c2p">Thin and crispy, from our new pizza oven.</p>
+            <a class="btn btn-cream" href="#menu" data-tab="pizza"><span class="btn-t" data-i="see_menu">Discover the menu</span><span class="btn-ar">→</span></a>
+          </div>
+          <div class="s-img"><video muted loop playsinline preload="none" poster="assets/poster-pizza.webp" data-src="film-pizza"></video></div>
+        </article>
+        <article class="s-card s-3">
+          <div class="s-txt">
+            <span class="s-n">03</span>
+            <h3 class="display" data-i="c3h" data-h>Italian <em>wines</em></h3>
+            <p data-i="c3p">A wide selection from the finest regions of Italy.</p>
+            <a class="btn btn-cream wa" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span class="btn-t" data-i="reserve_t">Reserve a table</span><span class="btn-ar">↗</span></a>
+          </div>
+          <div class="s-img"><video muted loop playsinline preload="none" poster="assets/poster-guests.webp" data-src="film-guests"></video></div>
+        </article>
+      </div>
     </div>
-    <div class="pillar-float" id="pillarFloat" aria-hidden="true"><img alt=""></div>
   </section>
 
   <!-- MENU -->
   <section class="menu" id="menu">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow" data-reveal><span class="num">03</span><span data-i="m_eye">The menu</span></p>
+    <div class="wrap menu-grid">
+      <aside class="menu-side">
+        <span class="tag" data-reveal><b>03</b><span data-i="m_eye">The menu</span></span>
         <h2 class="display h2" data-split data-i="m_h" data-h>Classic, <em>done properly.</em></h2>
         <p class="sec-lede" data-reveal data-i="m_p">Fresh pasta, homemade sauces and traditional specialties. Ask us about gluten-free and nut-free options.</p>
+        <div class="tabs-wrap" data-reveal>
+          <div class="tabs" id="tabs" role="tablist"></div>
+        </div>
+      </aside>
+      <div class="menu-main">
+        <div class="menu-body" id="menuBody"></div>
+        <p class="menu-note" data-i="m_note">All prices are in THB and include VAT · A 10% service charge will be added</p>
       </div>
-      <div class="tabs-wrap" data-reveal>
-        <div class="tabs" id="tabs" role="tablist"></div>
-      </div>
-      <div class="menu-body" id="menuBody"></div>
-      <p class="menu-note" data-i="m_note">All prices are in THB and include VAT · A 10% service charge will be added</p>
     </div>
   </section>
 
-  <!-- MARQUEE -->
   <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
 
   <!-- EVENTS -->
-  <section class="events dark" id="events">
+  <section class="events" id="events">
     <div class="wrap">
       <div class="sec-head">
-        <p class="eyebrow eyebrow-light" data-reveal><span class="num">04</span><span data-i="e_eye">What's on</span></p>
+        <span class="tag tag-light" data-reveal><b>04</b><span data-i="e_eye">What's on</span></span>
         <h2 class="display h2" data-split data-i="e_h" data-h>Every week, <em>a reason to come.</em></h2>
         <p class="sec-lede" data-reveal data-i="e_p">Champagne on Saturdays, live jazz on Sundays and wine dinners with the producers themselves.</p>
       </div>
@@ -193,19 +214,19 @@
         <article class="wk" data-reveal>
           <button class="wk-img" data-zoom="assets/ev-champagne.webp" data-cursor="Zoom" aria-label="View poster"><img src="assets/ev-champagne.webp" alt="The Champagne Affair poster" loading="lazy" width="512" height="640"></button>
           <div class="wk-body">
-            <span class="wk-day" data-i="e_sat">Every Saturday · 6 – 8 PM</span>
+            <span class="chip chip-line" data-i="e_sat">Every Saturday · 6 – 8 PM</span>
             <h3 class="display" data-i="e1h" data-h>The Champagne <em>Affair</em></h3>
             <p data-i="e1p">Drappier Carte d'Or by the glass (390 ฿) or bottle (1,900 ฿). Second cocktail on the house, with a complimentary canapé plate.</p>
-            <a class="link-u wa" data-m="The Champagne Affair" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span data-i="reserve">Reserve</span> →</a>
+            <a class="btn btn-sm btn-cream wa" data-m="The Champagne Affair" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span class="btn-t" data-i="reserve">Reserve</span><span class="btn-ar">↗</span></a>
           </div>
         </article>
         <article class="wk" data-reveal>
           <button class="wk-img" data-zoom="assets/ev-jazz.webp" data-cursor="Zoom" aria-label="View poster"><img src="assets/ev-jazz.webp" alt="Live Jazz poster" loading="lazy" width="512" height="640"></button>
           <div class="wk-body">
-            <span class="wk-day" data-i="e_sun">Every Sunday · 7 – 9 PM</span>
+            <span class="chip chip-line" data-i="e_sun">Every Sunday · 7 – 9 PM</span>
             <h3 class="display" data-i="e2h" data-h>Live <em>Jazz</em></h3>
             <p data-i="e2p">Live jazz, handcrafted cocktails and a happy hour to end your weekend on a high note.</p>
-            <a class="link-u wa" data-m="Live Jazz" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span data-i="reserve">Reserve</span> →</a>
+            <a class="btn btn-sm btn-cream wa" data-m="Live Jazz" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span class="btn-t" data-i="reserve">Reserve</span><span class="btn-ar">↗</span></a>
           </div>
         </article>
       </div>
@@ -218,7 +239,7 @@
             <span class="ev-meta" data-i="ev1m">Thursday · 6:30 PM</span>
             <h3 data-i="ev1h">Expat Night · Una Serata Italiana</h3>
             <p data-i="ev1p">A relaxed Italian evening at Blue Tree. Free entrance and a welcome drink.</p>
-            <div class="ev-foot"><span class="ev-price" data-i="ev1pr">Free entrance</span><a class="link-u wa" data-m="Expat Night on November 19" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span data-i="reserve">Reserve</span> →</a></div>
+            <div class="ev-foot"><span class="ev-price" data-i="ev1pr">Free entrance</span><a class="ev-go wa" data-m="Expat Night on November 19" href="https://wa.me/66922750638" target="_blank" rel="noopener" aria-label="Reserve">↗</a></div>
           </div>
         </article>
         <article class="ev" data-reveal>
@@ -227,7 +248,7 @@
             <span class="ev-meta" data-i="ev2m">Saturday · 7:00 PM</span>
             <h3 data-i="ev2h">Massolino Wine Dinner</h3>
             <p data-i="ev2p">Six wines, six traditional Piedmont dishes with Franco Massolino, owner and winemaker. Limited seats.</p>
-            <div class="ev-foot"><span class="ev-price">2,900 THB net / <span data-i="pp">person</span></span><a class="link-u wa" data-m="the Massolino Wine Dinner on November 21" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span data-i="reserve">Reserve</span> →</a></div>
+            <div class="ev-foot"><span class="ev-price">2,900 THB net / <span data-i="pp">person</span></span><a class="ev-go wa" data-m="the Massolino Wine Dinner on November 21" href="https://wa.me/66922750638" target="_blank" rel="noopener" aria-label="Reserve">↗</a></div>
           </div>
         </article>
         <article class="ev" data-reveal>
@@ -236,7 +257,7 @@
             <span class="ev-meta" data-i="ev3m">Wednesday · 6 – 8 PM</span>
             <h3 data-i="ev3h">Wine &amp; Jazz · Borgogno &amp; Petra</h3>
             <p data-i="ev3p">A tasting of Borgogno and Petra wines with premium canapés, live sax and guitar.</p>
-            <div class="ev-foot"><span class="ev-price">1,490 THB net / <span data-i="pp">person</span></span><a class="link-u wa" data-m="the Borgogno / Petra Wine Tasting on November 25" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span data-i="reserve">Reserve</span> →</a></div>
+            <div class="ev-foot"><span class="ev-price">1,490 THB net / <span data-i="pp">person</span></span><a class="ev-go wa" data-m="the Borgogno / Petra Wine Tasting on November 25" href="https://wa.me/66922750638" target="_blank" rel="noopener" aria-label="Reserve">↗</a></div>
           </div>
         </article>
       </div>
@@ -244,48 +265,50 @@
   </section>
 
   <!-- GALLERY -->
-  <section class="gallery paper" id="gallery">
+  <section class="gallery" id="gallery">
     <div class="gallery-pin" id="galleryPin">
       <div class="gallery-track" id="galleryTrack">
         <div class="gallery-intro">
-          <p class="eyebrow" data-reveal><span class="num">05</span><span data-i="g_eye">A look inside</span></p>
+          <span class="tag" data-reveal><b>05</b><span data-i="g_eye">A look inside</span></span>
           <h2 class="display h2" data-split data-i="g_h" data-h>From the oven, <em>to the table.</em></h2>
           <p class="gallery-hint" data-reveal><span data-i="g_hint">Keep scrolling</span> <span class="arr">→</span></p>
         </div>
         <div class="gallery-strip">
-        <figure class="g g-tall"><video muted loop playsinline preload="none" poster="assets/poster-pizza.webp" data-src="film-pizza"></video><figcaption>Il forno</figcaption></figure>
-        <figure class="g g-sq"><img src="assets/guests.webp" alt="Guests raising glasses at the trattoria" loading="lazy"><figcaption>Gli amici</figcaption></figure>
-        <figure class="g g-wide"><video muted loop playsinline preload="none" poster="assets/poster-pasta.webp" data-src="film-pasta"></video><figcaption>La pasta</figcaption></figure>
-        <figure class="g g-tall"><img src="assets/pizza.webp" alt="Roman-style pizzas with burrata" loading="lazy" style="object-position:50% 78%"><figcaption>La pizza</figcaption></figure>
-        <figure class="g g-wide"><video muted loop playsinline preload="none" poster="assets/poster-guests.webp" data-src="film-guests"></video><figcaption>La sera</figcaption></figure>
+          <figure class="g g-tall"><video muted loop playsinline preload="none" poster="assets/poster-pizza.webp" data-src="film-pizza"></video><figcaption class="chip chip-glass">Il forno</figcaption></figure>
+          <figure class="g g-sq"><img src="assets/guests.webp" alt="Guests raising glasses at the trattoria" loading="lazy"><figcaption class="chip chip-glass">Gli amici</figcaption></figure>
+          <figure class="g g-wide"><video muted loop playsinline preload="none" poster="assets/poster-pasta.webp" data-src="film-pasta"></video><figcaption class="chip chip-glass">La pasta</figcaption></figure>
+          <figure class="g g-tall"><img src="assets/pizza.webp" alt="Roman-style pizzas with burrata" loading="lazy" style="object-position:50% 78%"><figcaption class="chip chip-glass">La pizza</figcaption></figure>
+          <figure class="g g-wide"><video muted loop playsinline preload="none" poster="assets/poster-guests.webp" data-src="film-guests"></video><figcaption class="chip chip-glass">La sera</figcaption></figure>
         </div>
       </div>
     </div>
   </section>
 
   <!-- RESERVE -->
-  <section class="reserve" id="visit">
-    <div class="reserve-in">
-      <p class="eyebrow eyebrow-light" data-reveal><span class="num">06</span><span data-i="r_eye">Reservations</span></p>
-      <h2 class="reserve-title display" data-split><span data-i="r_h">Prenota</span><em>.</em></h2>
-      <p class="reserve-lede" data-reveal data-i="r_p">Book on WhatsApp in seconds. Walk-ins are welcome when there is room.</p>
-      <div class="reserve-cta" data-reveal>
-        <a class="btn btn-cream btn-lg wa" href="https://wa.me/66922750638" target="_blank" rel="noopener" data-magnetic><span class="btn-t" data-i="r_btn">Book on WhatsApp</span><span class="btn-ar">→</span></a>
-        <a class="reserve-tel" href="tel:+66922750638">+66 92 275 0638</a>
-      </div>
-      <div class="reserve-info" data-reveal>
-        <div><small data-i="f_hours">Hours</small><p><span data-i="r_h1">Monday to Saturday · 10 AM to 10 PM</span><br><span data-i="r_h2">Sunday · 12 PM to 10 PM</span></p></div>
-        <div><small data-i="f_visit">Visit</small><p>Blue Tree, Building F, 1st floor, Unit 4<br>Cherngtalay, Phuket</p></div>
-        <div><small data-i="r_now">Right now</small><p><span class="status" data-status></span></p></div>
+  <section class="reserve-sec" id="visit">
+    <div class="reserve">
+      <div class="reserve-in">
+        <span class="tag tag-light" data-reveal><b>06</b><span data-i="r_eye">Reservations</span></span>
+        <h2 class="reserve-title display" data-split><span data-i="r_h">Prenota</span><em>.</em></h2>
+        <p class="reserve-lede" data-reveal data-i="r_p">Book on WhatsApp in seconds. Walk-ins are welcome when there is room.</p>
+        <div class="reserve-cta" data-reveal>
+          <a class="btn btn-cream btn-lg wa" href="https://wa.me/66922750638" target="_blank" rel="noopener" data-magnetic><span class="btn-t" data-i="r_btn">Book on WhatsApp</span><span class="btn-ar">↗</span></a>
+          <a class="btn btn-glass btn-lg" href="tel:+66922750638"><span class="btn-t">+66 92 275 0638</span></a>
+        </div>
+        <div class="reserve-info">
+          <div data-reveal><small data-i="f_hours">Hours</small><p><span data-i="r_h1">Monday to Saturday · 10 AM to 10 PM</span><br><span data-i="r_h2">Sunday · 12 PM to 10 PM</span></p></div>
+          <div data-reveal><small data-i="f_visit">Visit</small><p>Blue Tree, Building F, 1st floor, Unit 4<br>Cherngtalay, Phuket</p></div>
+          <div data-reveal><small data-i="r_now">Right now</small><p><span class="status" data-status></span></p></div>
+        </div>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="faq paper" id="faq">
+  <section class="faq" id="faq">
     <div class="wrap faq-grid">
       <div class="faq-head">
-        <p class="eyebrow" data-reveal><span class="num">07</span><span data-i="q_eye">FAQ</span></p>
+        <span class="tag" data-reveal><b>07</b><span data-i="q_eye">FAQ</span></span>
         <h2 class="display h2" data-split data-i="q_h" data-h>Questions, <em>answered.</em></h2>
       </div>
       <div class="faq-list" id="faqList"></div>
@@ -293,42 +316,42 @@
   </section>
 </main>
 
-<footer class="foot dark">
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <img src="assets/logo-light.png" alt="Trattoria Luca Cinì" width="600" height="312" loading="lazy">
-      <p class="display" data-i="f_big" data-h>Benvenuti alla <em>Trattoria.</em></p>
+<footer class="foot">
+  <div class="foot-card">
+    <div class="wrap foot-grid">
+      <div class="foot-brand">
+        <img src="assets/logo-light.png" alt="Trattoria Luca Cinì" width="600" height="312" loading="lazy">
+        <p class="display" data-i="f_big" data-h>Benvenuti alla <em>Trattoria.</em></p>
+      </div>
+      <div>
+        <h4 data-i="f_visit">Visit</h4>
+        <p>Blue Tree, Building F, First Floor, Unit 4<br>4/6 Srisoonthorn Road, Cherngtalay<br>Thalang, Phuket 83110</p>
+        <a class="foot-link" href="https://maps.app.goo.gl/n8prb5ry2V5i68FF9" target="_blank" rel="noopener"><span data-i="f_maps">Open in Maps</span> ↗</a>
+      </div>
+      <div>
+        <h4 data-i="f_contact">Contact</h4>
+        <a href="tel:+66922750638">+66 92 275 0638</a>
+        <a href="mailto:trattorialucacini@gmail.com">trattorialucacini@gmail.com</a>
+        <a class="wa" href="https://wa.me/66922750638" target="_blank" rel="noopener">WhatsApp ↗</a>
+      </div>
+      <div>
+        <h4 data-i="f_hours">Hours</h4>
+        <p data-i="f_h" data-h>Mon – Sat · 10 AM – 10 PM<br>Sunday · 12 PM – 10 PM</p>
+        <h4 class="mt">Social</h4>
+        <a href="https://www.instagram.com/trattoria_luca_cini/" target="_blank" rel="noopener">Instagram ↗</a>
+        <a href="https://www.facebook.com/people/Trattoria-Luca-Cini-by-Chef-Bruna/" target="_blank" rel="noopener">Facebook ↗</a>
+      </div>
     </div>
-    <div>
-      <h4 data-i="f_visit">Visit</h4>
-      <p>Blue Tree, Building F, First Floor, Unit 4<br>4/6 Srisoonthorn Road, Cherngtalay<br>Thalang, Phuket 83110</p>
-      <a class="link-u" href="https://maps.app.goo.gl/n8prb5ry2V5i68FF9" target="_blank" rel="noopener"><span data-i="f_maps">Open in Maps</span> ↗</a>
-    </div>
-    <div>
-      <h4 data-i="f_contact">Contact</h4>
-      <a href="tel:+66922750638">+66 92 275 0638</a>
-      <a href="mailto:trattorialucacini@gmail.com">trattorialucacini@gmail.com</a>
-      <a class="wa" href="https://wa.me/66922750638" target="_blank" rel="noopener">WhatsApp ↗</a>
-    </div>
-    <div>
-      <h4 data-i="f_hours">Hours</h4>
-      <p data-i="f_h" data-h>Mon – Sat · 10 AM – 10 PM<br>Sunday · 12 PM – 10 PM</p>
-      <h4 class="mt">Social</h4>
-      <a href="https://www.instagram.com/trattoria_luca_cini/" target="_blank" rel="noopener">Instagram ↗</a>
-      <a href="https://www.facebook.com/people/Trattoria-Luca-Cini-by-Chef-Bruna/" target="_blank" rel="noopener">Facebook ↗</a>
-    </div>
+    <div class="foot-word" aria-hidden="true"><span id="footWord">Luca Cinì</span></div>
+    <div class="wrap foot-base"><span>© 2026 Trattoria Luca Cinì</span><span data-i="f_tag">Traditional Italian restaurant &amp; wines · Blue Tree Phuket</span><a href="#top" class="to-top" data-i="top">Back to top ↑</a></div>
   </div>
-  <div class="foot-word" aria-hidden="true"><span id="footWord">Luca Cinì</span></div>
-  <div class="wrap foot-base"><span>© 2026 Trattoria Luca Cinì</span><span data-i="f_tag">Traditional Italian restaurant &amp; wines · Blue Tree Phuket</span><a href="#top" class="to-top" data-i="top">Back to top ↑</a></div>
 </footer>
 
-<!-- mobile sticky bar -->
 <div class="mbar" id="mbar">
   <a href="#menu" data-i="n_menu">Menu</a>
   <a class="mbar-cta wa" href="https://wa.me/66922750638" target="_blank" rel="noopener"><span data-i="reserve_t">Reserve a table</span></a>
 </div>
 
-<!-- lightbox -->
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Poster"><button class="lb-x" aria-label="Close">×</button><img alt=""></div>
 
 <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
