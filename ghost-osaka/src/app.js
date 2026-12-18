@@ -3,7 +3,6 @@
   'use strict';
   const I = window.GHOST_I18N, D = window.GHOST_DATA;
   const LANGS = ['ja', 'en', 'ko', 'pt', 'zh-hans', 'zh-hant'];
-  const BLOB = 'https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/';
   const SITE = 'https://www.ghostosaka.com';
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
@@ -14,11 +13,12 @@
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
   if (reduced) document.documentElement.classList.add('reduced');
-  if (hasGsap) gsap.registerPlugin(ScrollTrigger);
+  if (hasGsap) { gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true }); }
 
-  // Optimised image via the club's own Next.js image endpoint, raw file as fallback.
-  const raw = p => BLOB + p;
-  const opt = (p, w = 1080) => `${SITE}/_next/image?url=${encodeURIComponent(BLOB + p)}&w=${w}&q=75`;
+  // Media ship with the page (media/img/*.webp, media/vid/*.mp4), named after the club's originals.
+  const base = p => p.split('/').pop().replace(/\.[0-9a-f]{10}\.(jpg|webp|mp4)$/, '');
+  const raw = p => (p.endsWith('.mp4') ? 'media/vid/' + base(p) + '.mp4' : 'media/img/' + base(p) + '.webp');
+  const opt = p => raw(p);
   const imgTag = (p, w, alt = '', extra = '') =>
     `<img src="${opt(p, w)}" data-raw="${raw(p)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra}>`;
   document.addEventListener('error', e => {
@@ -92,7 +92,9 @@
 
   /* ------------------------------------------------------------ language */
   const pickLang = () => {
-    const q = new URLSearchParams(location.search).get('lang');
+    const h = (location.hash || '').slice(1).toLowerCase();
+    if (LANGS.includes(h)) return h;
+    let q = null; try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (q && LANGS.includes(q.toLowerCase())) return q.toLowerCase();
     try { const s = localStorage.getItem('ghost-lang'); if (s && LANGS.includes(s)) return s; } catch (e) {}
     return 'ja';
@@ -115,9 +117,6 @@
     $$('.btn__label b[data-t]:not([data-i18n-t])').forEach(b => { b.dataset.t = b.textContent; });
     $$('[data-ext="book"]').forEach(a => a.href = siteUrl('/book-a-table'));
     $('#tkHours').textContent = T.tickets.hours;
-    const mf = $('#mapFrame');
-    const mapSrc = `https://www.google.com/maps?cid=7100074545597572546&output=embed&hl=${T.htmlLang.startsWith('zh') ? (lang === 'zh-hans' ? 'zh-CN' : 'zh-TW') : T.htmlLang}`;
-    if (mf.dataset.src !== mapSrc) { mf.dataset.src = mapSrc; mf.src = mapSrc; }
   }
 
   function renderLangMenus() {
@@ -444,7 +443,7 @@
     if (state.tab === 1) lines.push(`${C.position}: ${fd.get('position')}`);
     lines.push('', fd.get('message'));
     location.href = `mailto:info@ghostosaka.com?subject=${encodeURIComponent('[GHOST OSAKA] ' + kind)}&body=${encodeURIComponent(lines.join('\n'))}`;
-    toast(C.sent);
+    toast(C.sent + ' · info@ghostosaka.com');
   });
   function toast(msg) {
     const t = $('#toast'); t.textContent = msg; t.classList.add('is-on');
@@ -489,8 +488,7 @@
     if (!LANGS.includes(l) || l === lang) { closeLang(); return; }
     lang = l;
     try { localStorage.setItem('ghost-lang', l); } catch (e) {}
-    const u = new URL(location.href); if (l === 'ja') u.searchParams.delete('lang'); else u.searchParams.set('lang', l);
-    history.replaceState(null, '', u);
+    try { history.replaceState(null, '', l === 'ja' ? location.pathname + location.search : '#' + l); } catch (e) {}
     const go = () => { renderAll(); initDynamic(); closeLang(); if (document.fonts) document.fonts.ready.then(refreshSoon); };
     if (hasGsap && !reduced) {
       gsap.to('#main, .footer', { opacity: 0, duration: .25, onComplete: () => { go(); gsap.to('#main, .footer', { opacity: 1, duration: .5 }); } });
@@ -718,7 +716,7 @@
     };
     lock(true);
     if (seen || reduced || !hasGsap) {
-      if (hasGsap && !reduced) gsap.set('.intro__logo span', { yPercent: 0 });
+      if (hasGsap && !reduced) gsap.set('.intro__logo span', { yPercent: 0, opacity: 1 });
       finish();
       return;
     }
@@ -730,6 +728,7 @@
     $('#introEnter').addEventListener('click', enter);
     $('#introSkip').addEventListener('click', enter);
     const cnt = { v: 0 };
+    gsap.set('.intro__logo span', { yPercent: 110, opacity: 1 });
     gsap.timeline()
       .to('.intro__glow', { opacity: .9, scale: 1.1, duration: 2.4, ease: 'sine.inOut' }, 0)
       .to('.intro__logo span', { yPercent: 0, duration: 1.2, ease: 'expo.out', stagger: .07 }, .15)
@@ -762,6 +761,7 @@
   initAnimations();
   runIntro(heroIn);
   addEventListener('load', refreshSoon);
+  addEventListener('hashchange', () => { const h = location.hash.slice(1).toLowerCase(); if (LANGS.includes(h)) setLang(h); });
   if (document.fonts) document.fonts.ready.then(() => { refreshSoon(); setTab(state.tab, true); });
   addEventListener('resize', () => { setTab(state.tab, true); const a = $('.nav__links a.is-active'); if (a) { pill.style.width = a.offsetWidth + 'px'; pill.style.transform = `translateX(${a.offsetLeft}px)`; } });
 })();

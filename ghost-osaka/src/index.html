@@ -2,16 +2,16 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GHOST OSAKA | Osaka Night Club | 大阪 クラブ ゴースト</title>
+<meta name="claude:search" content="A dark, animated nightclub website concept for GHOST OSAKA in Shinsaibashi, in six languages. Visitors watch the hero video and reels, browse the photo gallery, pick a VIP table on a floor map, choose ticket dates and quantities, read the FAQ, and find access and contact details. A website redesign mock-up with neon pink-to-gold accents.">
+<meta name="robots" content="noindex, nofollow">
 <meta name="description" content="大阪を代表するナイトクラブ〈GHOST OSAKA〉 HIPHOPのストリートカルチャーとラグジュアリーが融合した空間で非日常体験を。">
 <meta name="theme-color" content="#050307">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://nxzio6plcekqgch6.public.blob.vercel-storage.com" crossorigin>
 <link id="font-base" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@300;400;500;600;700&display=swap">
 <link id="font-cjk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
-<link rel="icon" href="https://www.ghostosaka.com/favicon.ico">
 <style>/*{{STYLE}}*/</style>
 </head>
 <body class="is-locked">
@@ -40,6 +40,7 @@
   <div class="intro__glow"></div>
   <div class="intro__inner">
     <h2 class="intro__logo" aria-label="GHOST"><span>G</span><span>H</span><span>O</span><span>S</span><span>T</span></h2>
+    <p class="intro__concept">Website redesign concept</p>
     <div class="intro__meta"><span>OSAKA</span><span class="intro__bar"><i></i></span><span class="intro__count">0</span></div>
     <button class="intro__enter" id="introEnter" type="button">
       <span class="intro__ring" data-i18n="intro.enter">入場</span>
@@ -52,7 +53,7 @@
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
-  <a href="#home" class="nav__logo" aria-label="GHOST OSAKA"><b>GHOST</b><small>OSAKA</small></a>
+  <a href="#home" class="nav__logo" aria-label="GHOST OSAKA"><img src="media/img/logo-sm.webp" alt="GHOST" width="110" height="18"><small>OSAKA</small></a>
   <nav class="nav__links" aria-label="Main">
     <span class="nav__pill"></span>
     <a href="#home">Home</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#tickets">Tickets</a><a href="#faq">Q&amp;A</a><a href="#access">Access</a><a href="#contact">Contact</a>
@@ -87,8 +88,8 @@
 <!-- ============ HERO ============ -->
 <section class="hero" id="home">
   <div class="hero__media">
-    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/videos/gallery-hero-montage-square-poster.f1a21a1549.jpg">
-      <source src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/videos/videos/gallery-hero-montage-square.860c344d03.mp4" type="video/mp4">
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="media/img/gallery-hero-montage-square-poster.webp">
+      <source src="media/vid/gallery-hero-montage-square.mp4" type="video/mp4">
     </video>
   </div>
   <div class="hero__spot" aria-hidden="true"></div>
@@ -133,8 +134,8 @@
     </h2>
     <div class="about__grid" style="margin-top:clamp(48px,7vw,110px)">
       <div class="about__media" data-reveal>
-        <img data-parallax="-12" src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/main-floor/dance-floor-wide-04.259368c36d.jpg" alt="GHOST OSAKA main floor" loading="lazy">
-        <div class="about__float"><img src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/bottle-service/champagne-bottle-hand-close-06.19d2c74aab.jpg" alt="" loading="lazy"></div>
+        <img data-parallax="-12" src="media/img/dance-floor-wide-04.webp" alt="GHOST OSAKA main floor" loading="lazy">
+        <div class="about__float"><img src="media/img/champagne-bottle-hand-close-06.webp" alt="" loading="lazy"></div>
       </div>
       <div>
         <p class="about__body" id="aboutBody"></p>
@@ -148,7 +149,7 @@
 
 <!-- ============ GRAND LOUNGE ============ -->
 <section class="lounge" id="lounge">
-  <div class="lounge__media"><img src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/vip-seats/vip-lounge-overview-wide-07.607d34b673.jpg" alt="GHOST OSAKA Grand Lounge" loading="lazy"></div>
+  <div class="lounge__media"><img src="media/img/vip-lounge-overview-wide-07.webp" alt="GHOST OSAKA Grand Lounge" loading="lazy"></div>
   <div class="lounge__content">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
       <span class="eyebrow">GHOST OSAKA — EST. 2014</span>
@@ -237,7 +238,7 @@
     </div>
 
     <div class="bottle glass" data-reveal>
-      <div class="bottle__img"><img src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/bottle-service/champagne-sparkler-crowd-12.db82a89a67.jpg" alt="" loading="lazy"></div>
+      <div class="bottle__img"><img src="media/img/champagne-sparkler-crowd-12.webp" alt="" loading="lazy"></div>
       <div><span class="eyebrow" data-i18n="vip.bottle"></span><div class="bottle__word" style="margin-top:10px"><span>BOTTLE</span><span>MENU</span></div></div>
       <a class="btn btn--ghost" data-ext="book" target="_blank" rel="noopener" data-magnetic><span class="btn__label"><b data-i18n-t="vip.bottleView"></b></span><svg class="arr"><use href="#i-arrow"/></svg></a>
     </div>
@@ -250,7 +251,7 @@
     <div class="tickets__head">
       <div>
         <span class="eyebrow">GHOST OSAKA · GUEST EDITION</span>
-        <h2 class="h-xl" style="margin-top:22px" data-split-lines><span class="line"><span>TICK</span></span><span class="line"><span class="grad-text">ETS</span></span></h2>
+        <h2 class="h-xl" style="margin-top:22px" data-split-lines><span class="line"><span>TICKETS</span></span></h2>
       </div>
       <div class="tickets__hours" data-reveal><span id="tkHours">22:00 — 05:00</span><small>JST</small></div>
     </div>
@@ -319,7 +320,14 @@
       </div>
     </div>
     <div class="map" data-reveal>
-      <iframe id="mapFrame" title="GHOST OSAKA map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?cid=7100074545597572546&amp;output=embed&amp;hl=ja"></iframe>
+      <img class="map__bg" src="media/img/led-bar-room-wide-04.webp" alt="" loading="lazy">
+      <div class="map__card">
+        <div class="map__pin" aria-hidden="true"><span></span><i></i></div>
+        <img src="media/img/logo-sm.webp" alt="GHOST" style="height:22px;width:auto">
+        <p class="map__addr">B1F, 2-17-3 Nishi-Shinsaibashi<br>Chuo-ku, Osaka 542-0086</p>
+        <p class="map__area">AMEMURA · SHINSAIBASHI · OSAKA</p>
+        <a class="btn btn--grad btn--sm" href="https://www.google.com/maps?cid=7100074545597572546" target="_blank" rel="noopener"><span class="btn__label"><b data-i18n-t="access.maps">Google Maps →</b></span></a>
+      </div>
       <a class="map__ig glass" href="https://www.instagram.com/ghostosaka/" target="_blank" rel="noopener"><span style="display:flex;gap:10px;align-items:center;font-weight:700"><svg style="width:18px;height:18px"><use href="#i-ig"/></svg>@ghostosaka</span><svg style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
@@ -379,7 +387,7 @@
     <div class="footer__word" aria-hidden="true">GHOST</div>
     <div class="footer__bar">
       <div class="footer__links">
-        <span>© 2026 GHOST OSAKA</span>
+        <span>© 2026 GHOST OSAKA · Redesign concept</span>
         <span data-i18n="footer.operator"></span>
         <button type="button" id="openPrivacy" data-i18n="footer.privacy"></button>
         <a href="https://www.instagram.com/ghostosaka/" target="_blank" rel="noopener">Instagram</a>
@@ -407,7 +415,9 @@
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="concept">REDESIGN CONCEPT</div>
 
 <!--{{SCRIPTS}}-->
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#form input,#form textarea,#form select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>

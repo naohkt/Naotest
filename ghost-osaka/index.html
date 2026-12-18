@@ -2,16 +2,16 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GHOST OSAKA | Osaka Night Club | 大阪 クラブ ゴースト</title>
+<meta name="claude:search" content="A dark, animated nightclub website concept for GHOST OSAKA in Shinsaibashi, in six languages. Visitors watch the hero video and reels, browse the photo gallery, pick a VIP table on a floor map, choose ticket dates and quantities, read the FAQ, and find access and contact details. A website redesign mock-up with neon pink-to-gold accents.">
+<meta name="robots" content="noindex, nofollow">
 <meta name="description" content="大阪を代表するナイトクラブ〈GHOST OSAKA〉 HIPHOPのストリートカルチャーとラグジュアリーが融合した空間で非日常体験を。">
 <meta name="theme-color" content="#050307">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://nxzio6plcekqgch6.public.blob.vercel-storage.com" crossorigin>
 <link id="font-base" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@300;400;500;600;700&display=swap">
 <link id="font-cjk" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
-<link rel="icon" href="https://www.ghostosaka.com/favicon.ico">
 <style>/* ============ GHOST OSAKA — redesign ============ */
 :root{
   --bg:#050307; --bg2:#0b0710; --bg3:#120c18;
@@ -71,7 +71,8 @@ input,textarea,select{font:inherit;color:inherit}
   background:radial-gradient(circle,rgba(255,47,142,.55),rgba(138,59,255,.25) 45%,transparent 70%)}
 .intro__inner{position:relative;text-align:center;padding:0 24px}
 .intro__logo{font:300 clamp(56px,15vw,220px)/.9 var(--display);letter-spacing:.12em;margin:0 0 0 .12em;display:flex;justify-content:center;overflow:hidden}
-.intro__logo span{display:inline-block;transform:translateY(110%)}
+.intro__logo span{display:inline-block}
+.js .intro__logo span{opacity:0}
 .intro__meta{margin-top:28px;display:flex;justify-content:center;gap:18px;align-items:center;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--mute)}
 .intro__count{font-variant-numeric:tabular-nums;min-width:3ch;color:var(--ink)}
 .intro__bar{width:min(260px,50vw);height:1px;background:var(--line);position:relative;overflow:hidden}
@@ -93,7 +94,8 @@ input,textarea,select{font:inherit;color:inherit}
   transition:transform .6s var(--ease),background .4s,backdrop-filter .4s,border-color .4s;border-bottom:1px solid transparent}
 .nav.is-solid{background:rgba(5,3,7,.62);backdrop-filter:blur(18px) saturate(140%);-webkit-backdrop-filter:blur(18px) saturate(140%);border-color:var(--line)}
 .nav.is-hidden{transform:translateY(-100%)}
-.nav__logo{display:flex;align-items:center;gap:10px;font:400 18px/1 var(--display);letter-spacing:.28em}
+.nav__logo{display:flex;align-items:center;gap:12px;flex:none}
+.nav__logo img{height:17px;width:auto;display:block}
 .nav__logo b{font-weight:400}.nav__logo small{font:700 9px/1 var(--body);letter-spacing:.3em;color:var(--dim);padding-left:10px;border-left:1px solid var(--line2)}
 .nav__links{position:relative;display:flex;gap:4px;margin:0 auto;padding:6px;border-radius:99px;border:1px solid var(--line);background:rgba(255,255,255,.03)}
 .nav__links a{position:relative;padding:8px 14px;border-radius:99px;font-size:13px;font-weight:600;letter-spacing:.04em;color:var(--mute);transition:color .3s}
@@ -177,7 +179,7 @@ html[lang^="zh"] .h-xl,html[lang="ja"] .h-xl,html[lang="ko"] .h-xl,html[lang^="z
 .reveal-mask{overflow:hidden;border-radius:var(--radius)}
 .chip{display:inline-flex;align-items:center;gap:8px;height:34px;padding:0 14px;border-radius:99px;border:1px solid var(--line2);font-size:12px;font-weight:700;letter-spacing:.08em;color:var(--mute);background:rgba(255,255,255,.02)}
 .chip i{width:6px;height:6px;border-radius:50%;background:var(--pink);box-shadow:0 0 12px var(--pink)}
-.glass{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:var(--radius);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.06),rgba(255,255,255,.015));border:1px solid var(--line);border-radius:var(--radius)}
 
 /* ---------- hero ---------- */
 .hero{height:100svh;min-height:640px;position:relative;overflow:hidden}
@@ -341,7 +343,7 @@ html[lang="ja"] .about__body,html[lang^="zh"] .about__body,html[lang="ko"] .abou
 .panel__img img{width:100%;height:100%;object-fit:cover;opacity:.32;transition:opacity .6s,transform 1.4s var(--ease)}
 .panel__img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,7,16,.5),rgba(11,7,16,.96) 70%)}
 .panel__empty{margin:auto 0;color:var(--mute)}
-.panel__empty .h-md{color:var(--ink);margin-bottom:10px}
+.panel__empty .h-md{color:var(--ink);margin-bottom:10px;font-size:clamp(24px,2.3vw,36px)}
 .panel__tier{font-size:11px;font-weight:800;letter-spacing:.3em;color:var(--gold)}
 .panel__name{font:600 clamp(34px,3.6vw,56px)/1 var(--display);letter-spacing:-.03em;margin:10px 0 0}
 .panel__price{margin-top:auto;padding-top:28px;display:flex;align-items:flex-end;justify-content:space-between;gap:12px;border-top:1px solid var(--line)}
@@ -454,11 +456,18 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
 .info__row a{transition:color .3s}.info__row a:hover{color:var(--gold)}
 .access__cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:28px}
 .map{position:relative;border-radius:var(--radius);overflow:hidden;min-height:460px;border:1px solid var(--line);background:var(--bg3)}
-.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:invert(.92) hue-rotate(180deg) saturate(.6) contrast(.9) brightness(.95)}
-.map__pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);pointer-events:none;display:flex;flex-direction:column;align-items:center}
-.map__pin b{padding:8px 14px;border-radius:99px;background:var(--grad);color:#14060c;font:700 12px var(--display);letter-spacing:.16em;white-space:nowrap;box-shadow:0 10px 30px rgba(255,47,142,.4)}
-.map__pin i{width:2px;height:18px;background:var(--pink)}
-.map__ig{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px}
+.map__bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.45}
+.map::before{content:"";position:absolute;inset:0;z-index:1;background:
+  repeating-linear-gradient(0deg,rgba(255,255,255,.05) 0 1px,transparent 1px 56px),
+  repeating-linear-gradient(90deg,rgba(255,255,255,.05) 0 1px,transparent 1px 56px),
+  radial-gradient(60% 60% at 50% 45%,rgba(255,47,142,.25),rgba(5,3,7,.92) 75%)}
+.map__card{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:32px 24px 96px}
+.map__addr{margin:0;font:600 clamp(17px,1.6vw,22px)/1.45 var(--body)}
+.map__area{margin:0 0 6px;font-size:11px;font-weight:800;letter-spacing:.3em;color:var(--gold)}
+.map__pin{position:relative;width:64px;height:64px;display:grid;place-items:center;margin-bottom:6px}
+.map__pin span{width:18px;height:18px;border-radius:50%;background:var(--grad);box-shadow:0 0 30px var(--pink)}
+.map__pin i{position:absolute;inset:0;border-radius:50%;border:1px solid var(--pink);animation:pulse 2.2s var(--ease) infinite}
+.map__ig{z-index:3;position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px}
 
 /* ---------- contact ---------- */
 .contact{background:var(--bg2)}
@@ -542,6 +551,17 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
 }
 .reduced .reels__viewport{overflow-x:auto}
 
+/* concept label */
+.concept{position:fixed;left:14px;bottom:14px;z-index:110;padding:7px 12px;border-radius:99px;background:rgba(5,3,7,.78);border:1px solid var(--line2);font:800 9.5px/1 var(--body);letter-spacing:.22em;color:var(--mute);pointer-events:none}
+.intro__concept{margin:22px 0 0;font-size:11px;font-weight:800;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+
+/* touch devices: lighter effects for smooth scrolling */
+@media (hover:none),(pointer:coarse){
+  .grain{animation:none;inset:0}
+  .nav.is-solid{backdrop-filter:none;-webkit-backdrop-filter:none;background:rgba(5,3,7,.92)}
+  .lang__menu{backdrop-filter:none;-webkit-backdrop-filter:none;background:#120c18}
+}
+
 /* ---------- responsive ---------- */
 @media (max-width:1180px){
   .nav__links{display:none}
@@ -591,6 +611,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
   .masonry{columns:2 140px}
   .tile{border-radius:12px}
   .footer__bar{flex-direction:column;align-items:flex-start}
+  .concept{left:10px;bottom:10px;padding:5px 9px;font-size:8px}
   .lightbox__stage{height:70vh}
   .stats{grid-template-columns:1fr 1fr}
   .stat{min-height:120px}
@@ -627,6 +648,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
   <div class="intro__glow"></div>
   <div class="intro__inner">
     <h2 class="intro__logo" aria-label="GHOST"><span>G</span><span>H</span><span>O</span><span>S</span><span>T</span></h2>
+    <p class="intro__concept">Website redesign concept</p>
     <div class="intro__meta"><span>OSAKA</span><span class="intro__bar"><i></i></span><span class="intro__count">0</span></div>
     <button class="intro__enter" id="introEnter" type="button">
       <span class="intro__ring" data-i18n="intro.enter">入場</span>
@@ -639,7 +661,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
 
 <!-- ============ NAV ============ -->
 <header class="nav" id="nav">
-  <a href="#home" class="nav__logo" aria-label="GHOST OSAKA"><b>GHOST</b><small>OSAKA</small></a>
+  <a href="#home" class="nav__logo" aria-label="GHOST OSAKA"><img src="media/img/logo-sm.webp" alt="GHOST" width="110" height="18"><small>OSAKA</small></a>
   <nav class="nav__links" aria-label="Main">
     <span class="nav__pill"></span>
     <a href="#home">Home</a><a href="#about">About</a><a href="#gallery">Gallery</a><a href="#tickets">Tickets</a><a href="#faq">Q&amp;A</a><a href="#access">Access</a><a href="#contact">Contact</a>
@@ -674,8 +696,8 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
 <!-- ============ HERO ============ -->
 <section class="hero" id="home">
   <div class="hero__media">
-    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/videos/gallery-hero-montage-square-poster.f1a21a1549.jpg">
-      <source src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/videos/videos/gallery-hero-montage-square.860c344d03.mp4" type="video/mp4">
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="media/img/gallery-hero-montage-square-poster.webp">
+      <source src="media/vid/gallery-hero-montage-square.mp4" type="video/mp4">
     </video>
   </div>
   <div class="hero__spot" aria-hidden="true"></div>
@@ -720,8 +742,8 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
     </h2>
     <div class="about__grid" style="margin-top:clamp(48px,7vw,110px)">
       <div class="about__media" data-reveal>
-        <img data-parallax="-12" src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/main-floor/dance-floor-wide-04.259368c36d.jpg" alt="GHOST OSAKA main floor" loading="lazy">
-        <div class="about__float"><img src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/bottle-service/champagne-bottle-hand-close-06.19d2c74aab.jpg" alt="" loading="lazy"></div>
+        <img data-parallax="-12" src="media/img/dance-floor-wide-04.webp" alt="GHOST OSAKA main floor" loading="lazy">
+        <div class="about__float"><img src="media/img/champagne-bottle-hand-close-06.webp" alt="" loading="lazy"></div>
       </div>
       <div>
         <p class="about__body" id="aboutBody"></p>
@@ -735,7 +757,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
 
 <!-- ============ GRAND LOUNGE ============ -->
 <section class="lounge" id="lounge">
-  <div class="lounge__media"><img src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/vip-seats/vip-lounge-overview-wide-07.607d34b673.jpg" alt="GHOST OSAKA Grand Lounge" loading="lazy"></div>
+  <div class="lounge__media"><img src="media/img/vip-lounge-overview-wide-07.webp" alt="GHOST OSAKA Grand Lounge" loading="lazy"></div>
   <div class="lounge__content">
     <div style="display:flex;justify-content:space-between;align-items:center;gap:12px">
       <span class="eyebrow">GHOST OSAKA — EST. 2014</span>
@@ -824,7 +846,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
     </div>
 
     <div class="bottle glass" data-reveal>
-      <div class="bottle__img"><img src="https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/images/bottle-service/champagne-sparkler-crowd-12.db82a89a67.jpg" alt="" loading="lazy"></div>
+      <div class="bottle__img"><img src="media/img/champagne-sparkler-crowd-12.webp" alt="" loading="lazy"></div>
       <div><span class="eyebrow" data-i18n="vip.bottle"></span><div class="bottle__word" style="margin-top:10px"><span>BOTTLE</span><span>MENU</span></div></div>
       <a class="btn btn--ghost" data-ext="book" target="_blank" rel="noopener" data-magnetic><span class="btn__label"><b data-i18n-t="vip.bottleView"></b></span><svg class="arr"><use href="#i-arrow"/></svg></a>
     </div>
@@ -837,7 +859,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
     <div class="tickets__head">
       <div>
         <span class="eyebrow">GHOST OSAKA · GUEST EDITION</span>
-        <h2 class="h-xl" style="margin-top:22px" data-split-lines><span class="line"><span>TICK</span></span><span class="line"><span class="grad-text">ETS</span></span></h2>
+        <h2 class="h-xl" style="margin-top:22px" data-split-lines><span class="line"><span>TICKETS</span></span></h2>
       </div>
       <div class="tickets__hours" data-reveal><span id="tkHours">22:00 — 05:00</span><small>JST</small></div>
     </div>
@@ -906,7 +928,14 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
       </div>
     </div>
     <div class="map" data-reveal>
-      <iframe id="mapFrame" title="GHOST OSAKA map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?cid=7100074545597572546&amp;output=embed&amp;hl=ja"></iframe>
+      <img class="map__bg" src="media/img/led-bar-room-wide-04.webp" alt="" loading="lazy">
+      <div class="map__card">
+        <div class="map__pin" aria-hidden="true"><span></span><i></i></div>
+        <img src="media/img/logo-sm.webp" alt="GHOST" style="height:22px;width:auto">
+        <p class="map__addr">B1F, 2-17-3 Nishi-Shinsaibashi<br>Chuo-ku, Osaka 542-0086</p>
+        <p class="map__area">AMEMURA · SHINSAIBASHI · OSAKA</p>
+        <a class="btn btn--grad btn--sm" href="https://www.google.com/maps?cid=7100074545597572546" target="_blank" rel="noopener"><span class="btn__label"><b data-i18n-t="access.maps">Google Maps →</b></span></a>
+      </div>
       <a class="map__ig glass" href="https://www.instagram.com/ghostosaka/" target="_blank" rel="noopener"><span style="display:flex;gap:10px;align-items:center;font-weight:700"><svg style="width:18px;height:18px"><use href="#i-ig"/></svg>@ghostosaka</span><svg style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>
     </div>
   </div>
@@ -966,7 +995,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
     <div class="footer__word" aria-hidden="true">GHOST</div>
     <div class="footer__bar">
       <div class="footer__links">
-        <span>© 2026 GHOST OSAKA</span>
+        <span>© 2026 GHOST OSAKA · Redesign concept</span>
         <span data-i18n="footer.operator"></span>
         <button type="button" id="openPrivacy" data-i18n="footer.privacy"></button>
         <a href="https://www.instagram.com/ghostosaka/" target="_blank" rel="noopener">Instagram</a>
@@ -994,6 +1023,7 @@ html[lang="ja"] .access__desc{font-size:clamp(20px,2vw,30px)}
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="concept">REDESIGN CONCEPT</div>
 
 <script>/* vendor/gsap.min.js */
 /*!
@@ -4948,7 +4978,6 @@ window.GHOST_DATA={
   'use strict';
   const I = window.GHOST_I18N, D = window.GHOST_DATA;
   const LANGS = ['ja', 'en', 'ko', 'pt', 'zh-hans', 'zh-hant'];
-  const BLOB = 'https://nxzio6plcekqgch6.public.blob.vercel-storage.com/media/';
   const SITE = 'https://www.ghostosaka.com';
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
@@ -4959,11 +4988,12 @@ window.GHOST_DATA={
   const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
   const hasGsap = typeof window.gsap !== 'undefined' && typeof window.ScrollTrigger !== 'undefined';
   if (reduced) document.documentElement.classList.add('reduced');
-  if (hasGsap) gsap.registerPlugin(ScrollTrigger);
+  if (hasGsap) { gsap.registerPlugin(ScrollTrigger); ScrollTrigger.config({ ignoreMobileResize: true }); }
 
-  // Optimised image via the club's own Next.js image endpoint, raw file as fallback.
-  const raw = p => BLOB + p;
-  const opt = (p, w = 1080) => `${SITE}/_next/image?url=${encodeURIComponent(BLOB + p)}&w=${w}&q=75`;
+  // Media ship with the page (media/img/*.webp, media/vid/*.mp4), named after the club's originals.
+  const base = p => p.split('/').pop().replace(/\.[0-9a-f]{10}\.(jpg|webp|mp4)$/, '');
+  const raw = p => (p.endsWith('.mp4') ? 'media/vid/' + base(p) + '.mp4' : 'media/img/' + base(p) + '.webp');
+  const opt = p => raw(p);
   const imgTag = (p, w, alt = '', extra = '') =>
     `<img src="${opt(p, w)}" data-raw="${raw(p)}" alt="${esc(alt)}" loading="lazy" decoding="async" ${extra}>`;
   document.addEventListener('error', e => {
@@ -5037,7 +5067,9 @@ window.GHOST_DATA={
 
   /* ------------------------------------------------------------ language */
   const pickLang = () => {
-    const q = new URLSearchParams(location.search).get('lang');
+    const h = (location.hash || '').slice(1).toLowerCase();
+    if (LANGS.includes(h)) return h;
+    let q = null; try { q = new URLSearchParams(location.search).get('lang'); } catch (e) {}
     if (q && LANGS.includes(q.toLowerCase())) return q.toLowerCase();
     try { const s = localStorage.getItem('ghost-lang'); if (s && LANGS.includes(s)) return s; } catch (e) {}
     return 'ja';
@@ -5060,9 +5092,6 @@ window.GHOST_DATA={
     $$('.btn__label b[data-t]:not([data-i18n-t])').forEach(b => { b.dataset.t = b.textContent; });
     $$('[data-ext="book"]').forEach(a => a.href = siteUrl('/book-a-table'));
     $('#tkHours').textContent = T.tickets.hours;
-    const mf = $('#mapFrame');
-    const mapSrc = `https://www.google.com/maps?cid=7100074545597572546&output=embed&hl=${T.htmlLang.startsWith('zh') ? (lang === 'zh-hans' ? 'zh-CN' : 'zh-TW') : T.htmlLang}`;
-    if (mf.dataset.src !== mapSrc) { mf.dataset.src = mapSrc; mf.src = mapSrc; }
   }
 
   function renderLangMenus() {
@@ -5389,7 +5418,7 @@ window.GHOST_DATA={
     if (state.tab === 1) lines.push(`${C.position}: ${fd.get('position')}`);
     lines.push('', fd.get('message'));
     location.href = `mailto:info@ghostosaka.com?subject=${encodeURIComponent('[GHOST OSAKA] ' + kind)}&body=${encodeURIComponent(lines.join('\n'))}`;
-    toast(C.sent);
+    toast(C.sent + ' · info@ghostosaka.com');
   });
   function toast(msg) {
     const t = $('#toast'); t.textContent = msg; t.classList.add('is-on');
@@ -5434,8 +5463,7 @@ window.GHOST_DATA={
     if (!LANGS.includes(l) || l === lang) { closeLang(); return; }
     lang = l;
     try { localStorage.setItem('ghost-lang', l); } catch (e) {}
-    const u = new URL(location.href); if (l === 'ja') u.searchParams.delete('lang'); else u.searchParams.set('lang', l);
-    history.replaceState(null, '', u);
+    try { history.replaceState(null, '', l === 'ja' ? location.pathname + location.search : '#' + l); } catch (e) {}
     const go = () => { renderAll(); initDynamic(); closeLang(); if (document.fonts) document.fonts.ready.then(refreshSoon); };
     if (hasGsap && !reduced) {
       gsap.to('#main, .footer', { opacity: 0, duration: .25, onComplete: () => { go(); gsap.to('#main, .footer', { opacity: 1, duration: .5 }); } });
@@ -5663,7 +5691,7 @@ window.GHOST_DATA={
     };
     lock(true);
     if (seen || reduced || !hasGsap) {
-      if (hasGsap && !reduced) gsap.set('.intro__logo span', { yPercent: 0 });
+      if (hasGsap && !reduced) gsap.set('.intro__logo span', { yPercent: 0, opacity: 1 });
       finish();
       return;
     }
@@ -5675,6 +5703,7 @@ window.GHOST_DATA={
     $('#introEnter').addEventListener('click', enter);
     $('#introSkip').addEventListener('click', enter);
     const cnt = { v: 0 };
+    gsap.set('.intro__logo span', { yPercent: 110, opacity: 1 });
     gsap.timeline()
       .to('.intro__glow', { opacity: .9, scale: 1.1, duration: 2.4, ease: 'sine.inOut' }, 0)
       .to('.intro__logo span', { yPercent: 0, duration: 1.2, ease: 'expo.out', stagger: .07 }, .15)
@@ -5707,10 +5736,12 @@ window.GHOST_DATA={
   initAnimations();
   runIntro(heroIn);
   addEventListener('load', refreshSoon);
+  addEventListener('hashchange', () => { const h = location.hash.slice(1).toLowerCase(); if (LANGS.includes(h)) setLang(h); });
   if (document.fonts) document.fonts.ready.then(() => { refreshSoon(); setTab(state.tab, true); });
   addEventListener('resize', () => { setTab(state.tab, true); const a = $('.nav__links a.is-active'); if (a) { pill.style.width = a.offsetWidth + 'px'; pill.style.transform = `translateX(${a.offsetLeft}px)`; } });
 })();
 
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('#form input,#form textarea,#form select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
